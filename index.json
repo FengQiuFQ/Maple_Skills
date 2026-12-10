@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "kind": "skills",
+  "generated_at": "2026-12-10T14:25:54+00:00",
+  "commit": "0e266109f1bb0c5afdb75939e6656030395b5cf5",
+  "repository": "FengQiuFQ/Maple_Skills",
+  "scenarios": [
+    "general",
+    "coding",
+    "writing",
+    "translation",
+    "study",
+    "phone",
+    "productivity",
+    "roleplay",
+    "other"
+  ],
+  "count": 3,
+  "items": [
+    {
+      "id": "official/commit-message",
+      "author": "official",
+      "slug": "commit-message",
+      "name": "提交信息助手",
+      "skill": "commit-message",
+      "scenario": "coding",
+      "description": "根据代码改动（git diff、改动说明或文件列表）写 Git 提交信息。用户要求写提交信息、整理 commit、或准备提交代码时使用。",
+      "tags": [
+        "Git",
+        "提交信息"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/commit-message",
+      "size": 1378,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "size": 1378,
+          "sha256": "afc98d4f658ba6e779cad100ace95e89097139e330709429807a98622d96f1c0"
+        }
+      ],
+      "updated_at": "2026-12-10T14:25:53Z"
+    },
+    {
+      "id": "official/logcat-triage",
+      "author": "official",
+      "slug": "logcat-triage",
+      "name": "Logcat 崩溃分析",
+      "skill": "logcat-triage",
+      "scenario": "coding",
+      "description": "分析 Android 崩溃日志、ANR 和 logcat 输出，定位最可能的原因并给出修复步骤。用户贴出崩溃堆栈、日志片段或描述应用闪退、卡死时使用。",
+      "tags": [
+        "Android",
+        "崩溃",
+        "日志"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/logcat-triage",
+      "size": 2681,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "size": 1360,
+          "sha256": "3caf3a1a29b1e1371e8f6542d6d2463df0378f6ffcd795b17b2e2e7c51ae8393"
+        },
+        {
+          "path": "references/exceptions.md",
+          "size": 1321,
+          "sha256": "8a12ef1a753c746700a4426df663f8e2d62a69d4971f9b8b9992aa92d90ea316"
+        }
+      ],
+      "updated_at": "2026-12-10T14:25:53Z"
+    },
+    {
+      "id": "official/release-notes",
+      "author": "official",
+      "slug": "release-notes",
+      "name": "版本更新说明",
+      "skill": "release-notes",
+      "scenario": "writing",
+      "description": "把提交记录、合并请求列表或改动说明整理成面向用户的版本更新说明。用户要求写更新日志、发版说明、changelog 时使用。",
+      "tags": [
+        "发版",
+        "更新日志"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/release-notes",
+      "size": 1250,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "size": 1250,
+          "sha256": "882b96685fae2fba77f294b8eb5d32d4b6b12059eef50583590a517beb8683e5"
+        }
+      ],
+      "updated_at": "2026-12-10T14:25:53Z"
+    }
+  ]
+}
