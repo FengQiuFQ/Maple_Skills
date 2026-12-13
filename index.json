@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "kind": "skills",
-  "generated_at": "2026-12-10T14:25:54+00:00",
-  "commit": "0e266109f1bb0c5afdb75939e6656030395b5cf5",
+  "generated_at": "2026-12-13T16:21:54+00:00",
+  "commit": "45f75242ccadb634c00d816b6e53bb3546e2f00a",
   "repository": "FengQiuFQ/Maple_Skills",
   "scenarios": [
     "general",
@@ -15,7 +15,7 @@
     "roleplay",
     "other"
   ],
-  "count": 3,
+  "count": 4,
   "items": [
     {
       "id": "official/commit-message",
@@ -94,6 +94,30 @@
         }
       ],
       "updated_at": "2026-12-10T14:25:53Z"
+    },
+    {
+      "id": "ldy1417/commit-message",
+      "author": "ldy1417",
+      "slug": "commit-message",
+      "name": "提交信息助手",
+      "skill": "commit-message",
+      "scenario": "coding",
+      "description": "根据代码改动（git diff、改动说明或文件列表）写 Git 提交信息。用户要求写提交信息、整理 commit、或准备提交代码时使用。",
+      "tags": [
+        "Git",
+        "提交信息"
+      ],
+      "language": "zh-CN",
+      "path": "skills/ldy1417/commit-message",
+      "size": 1378,
+      "files": [
+        {
+          "path": "SKILL.md",
+          "size": 1378,
+          "sha256": "afc98d4f658ba6e779cad100ace95e89097139e330709429807a98622d96f1c0"
+        }
+      ],
+      "updated_at": "2026-12-12T13:16:33+08:00"
     }
   ]
 }
