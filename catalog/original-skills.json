@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "id": "official/csv-cleaning",
+      "license": "CC0-1.0",
+      "requirements": "Python 标准库；可读取的 CSV 文件"
+    },
+    {
+      "id": "official/spreadsheet-audit",
+      "license": "CC0-1.0",
+      "requirements": "基础检查仅需 Python 标准库；重算需可用的表格引擎"
+    },
+    {
+      "id": "official/sqlite-analysis",
+      "license": "CC0-1.0",
+      "requirements": "Python 标准库；可读取的未加密 SQLite 数据库"
+    },
+    {
+      "id": "official/json-transform",
+      "license": "CC0-1.0",
+      "requirements": "Python 标准库；可选 jq"
+    },
+    {
+      "id": "official/log-analysis",
+      "license": "CC0-1.0",
+      "requirements": "日志文件或已配置的日志检索 MCP"
+    },
+    {
+      "id": "official/chart-report",
+      "license": "CC0-1.0",
+      "requirements": "数据文件；按任务使用 matplotlib 或现有图表工具"
+    },
+    {
+      "id": "official/docx-review",
+      "license": "CC0-1.0",
+      "requirements": "DOCX 文件；读取工具；视觉验收需可用的文档渲染器"
+    },
+    {
+      "id": "official/markdown-to-document",
+      "license": "CC0-1.0",
+      "requirements": "文件工具；需要导出时检查 Pandoc 及目标格式的渲染依赖"
+    },
+    {
+      "id": "official/slide-outline",
+      "license": "CC0-1.0",
+      "requirements": "用户材料；文件工具；无需外部账户"
+    },
+    {
+      "id": "official/ocr-extract",
+      "license": "CC0-1.0",
+      "requirements": "图像读取能力；批量 OCR 可用 Tesseract 与对应语言包"
+    },
+    {
+      "id": "official/source-fact-check",
+      "license": "CC0-1.0",
+      "requirements": "可检索或读取原始来源的工具；用户提供的待核对材料"
+    },
+    {
+      "id": "official/meeting-minutes",
+      "license": "CC0-1.0",
+      "requirements": "会议记录或转写文本；无需外部账户"
+    },
+    {
+      "id": "official/weekly-planning",
+      "license": "CC0-1.0",
+      "requirements": "工作记录或任务清单；无需外部账户"
+    },
+    {
+      "id": "official/technical-translation",
+      "license": "CC0-1.0",
+      "requirements": "待翻译材料；可选术语表"
+    },
+    {
+      "id": "official/localization-review",
+      "license": "CC0-1.0",
+      "requirements": "项目资源文件；项目现有 Lint 或本地化测试"
+    },
+    {
+      "id": "official/spaced-repetition",
+      "license": "CC0-1.0",
+      "requirements": "学习材料；导出脚本仅需 Python 标准库"
+    },
+    {
+      "id": "official/explain-code",
+      "license": "CC0-1.0",
+      "requirements": "目标项目文件；可选测试或调试环境"
+    },
+    {
+      "id": "official/requirements-to-tasks",
+      "license": "CC0-1.0",
+      "requirements": "需求材料；可选项目文件或任务管理 MCP"
+    },
+    {
+      "id": "official/api-contract-testing",
+      "license": "CC0-1.0",
+      "requirements": "接口契约或源码；项目现有测试环境"
+    },
+    {
+      "id": "official/git-conflict-resolution",
+      "license": "CC0-1.0",
+      "requirements": "Git；目标仓库；现有测试环境"
+    },
+    {
+      "id": "official/dependency-upgrade",
+      "license": "CC0-1.0",
+      "requirements": "项目清单和锁文件；包管理器；官方文档检索"
+    },
+    {
+      "id": "official/sql-migration-review",
+      "license": "CC0-1.0",
+      "requirements": "迁移文件；数据库类型和版本；可用的测试副本"
+    },
+    {
+      "id": "official/phone-workflow",
+      "license": "CC0-1.0",
+      "requirements": "已启用的手机工具或手机操控能力；相应系统权限"
+    },
+    {
+      "id": "official/phone-data-entry",
+      "license": "CC0-1.0",
+      "requirements": "用户数据；已启用的手机操控或对应应用 MCP"
+    },
+    {
+      "id": "official/android-ui-regression",
+      "license": "CC0-1.0",
+      "requirements": "已连接设备或模拟器；可用的截图与交互工具；待测构建"
+    },
+    {
+      "id": "official/file-organizer",
+      "license": "CC0-1.0",
+      "requirements": "文件工具；计划脚本仅需 Python 标准库"
+    },
+    {
+      "id": "official/mcp-connection-diagnostics",
+      "license": "CC0-1.0",
+      "requirements": "MCP 配置与日志；用户指定的服务器；必要的访问令牌"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schema": 1,
+  "suites": [
+    {
+      "id": "superpowers",
+      "repository": "obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "entry_skill": "official/superpowers",
+      "skills": [
+        "official/superpowers",
+        "official/superpowers-brainstorming",
+        "official/superpowers-writing-plans",
+        "official/superpowers-executing-plans",
+        "official/superpowers-subagent-development",
+        "official/superpowers-parallel-agents",
+        "official/superpowers-tdd",
+        "official/superpowers-debugging",
+        "official/superpowers-request-review",
+        "official/superpowers-receive-review",
+        "official/superpowers-verification",
+        "official/superpowers-worktrees",
+        "official/superpowers-finish-branch",
+        "official/superpowers-writing-skills",
+        "official/superpowers-session-diagnostics"
+      ]
+    },
+    {
+      "id": "ponytail",
+      "repository": "DietrichGebert/ponytail",
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "entry_skill": "official/ponytail",
+      "skills": [
+        "official/ponytail",
+        "official/ponytail-review",
+        "official/ponytail-audit",
+        "official/ponytail-debt",
+        "official/ponytail-gain",
+        "official/ponytail-help",
+        "official/ponytail-task-to-pr"
+      ]
+    }
+  ]
+}

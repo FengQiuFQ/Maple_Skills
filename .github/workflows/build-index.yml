@@ -7,7 +7,11 @@ on:
     branches: [main]
     paths:
       - "skills/**"
-      - "scripts/library.py"
+      - "catalog/**"
+      - "scripts/**"
+      - "tests/**"
+      - ".github/workflows/build-index.yml"
+      - ".github/workflows/catalog-check.yml"
   workflow_dispatch:
 
 permissions:
@@ -18,12 +22,18 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  verify:
+    uses: ./.github/workflows/catalog-check.yml
+    permissions:
+      contents: read
+
   build:
+    needs: verify
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.sha }}
           fetch-depth: 0
       - name: Build index
         run: python3 scripts/library.py build --commit "$(git rev-parse HEAD)"

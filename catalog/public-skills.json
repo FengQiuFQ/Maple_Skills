@@ -1,0 +1,435 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "id": "official/algorithmic-art",
+      "repository": "anthropics/skills",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/algorithmic-art",
+      "license": "Apache-2.0",
+      "requirements": "文件工具；预览 p5.js 的浏览器"
+    },
+    {
+      "id": "official/frontend-design",
+      "repository": "anthropics/skills",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/frontend-design",
+      "license": "Apache-2.0",
+      "requirements": "项目文件工具；前端项目现有构建环境"
+    },
+    {
+      "id": "official/internal-comms",
+      "repository": "anthropics/skills",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/internal-comms",
+      "license": "Apache-2.0",
+      "requirements": "读取用户提供的材料；无需外部账户"
+    },
+    {
+      "id": "official/mcp-builder",
+      "repository": "anthropics/skills",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/mcp-builder",
+      "license": "Apache-2.0",
+      "requirements": "Python 或 Node.js；MCP SDK；联网读取协议文档"
+    },
+    {
+      "id": "official/pdf-toolkit",
+      "repository": "anthropics/skills",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/pdf",
+      "license": "Apache-2.0",
+      "requirements": "Python；按操作检查 pypdf、pdfplumber、reportlab、Poppler 或 Tesseract"
+    },
+    {
+      "id": "official/slack-gif-creator",
+      "repository": "anthropics/skills",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/slack-gif-creator",
+      "license": "Apache-2.0",
+      "requirements": "Python；Pillow、imageio、numpy"
+    },
+    {
+      "id": "official/theme-factory",
+      "repository": "anthropics/skills",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/theme-factory",
+      "license": "Apache-2.0",
+      "requirements": "文件工具；具体输出格式对应的编辑工具"
+    },
+    {
+      "id": "official/webapp-testing",
+      "repository": "anthropics/skills",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "path": "skills/webapp-testing",
+      "license": "Apache-2.0",
+      "requirements": "Python；Playwright 及对应浏览器运行环境，可使用已连接的电脑 MCP"
+    },
+    {
+      "id": "official/aspnet-core",
+      "repository": "openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/aspnet-core",
+      "license": "Apache-2.0",
+      "requirements": "项目文件工具；与项目版本匹配的 .NET SDK"
+    },
+    {
+      "id": "official/cli-creator",
+      "repository": "openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/cli-creator",
+      "license": "Apache-2.0",
+      "requirements": "文件与终端工具；根据项目选择 Python、Node.js 或 Rust"
+    },
+    {
+      "id": "official/gh-address-comments",
+      "repository": "openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/gh-address-comments",
+      "license": "Apache-2.0",
+      "requirements": "Git、Python、已登录的 gh CLI；目标仓库访问权限"
+    },
+    {
+      "id": "official/gh-fix-ci",
+      "repository": "openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/gh-fix-ci",
+      "license": "Apache-2.0",
+      "requirements": "Git、Python、已登录的 gh CLI"
+    },
+    {
+      "id": "official/jupyter-notebook",
+      "repository": "openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/jupyter-notebook",
+      "license": "Apache-2.0",
+      "requirements": "Python；创建模板无需第三方依赖，执行单元格需相应内核和项目依赖"
+    },
+    {
+      "id": "official/netlify-deploy",
+      "repository": "openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/netlify-deploy",
+      "license": "Apache-2.0",
+      "requirements": "Node.js、npm、Netlify CLI；已配置的目标账户"
+    },
+    {
+      "id": "official/openai-docs",
+      "repository": "openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/openai-docs",
+      "license": "Apache-2.0",
+      "requirements": "可联网的官方文档检索工具或已启用的文档 MCP"
+    },
+    {
+      "id": "official/playwright",
+      "repository": "openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/playwright",
+      "license": "Apache-2.0",
+      "requirements": "Node.js、npx、Playwright 浏览器；手机终端缺少浏览器时使用电脑 MCP"
+    },
+    {
+      "id": "official/render-deploy",
+      "repository": "openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/render-deploy",
+      "license": "Apache-2.0",
+      "requirements": "项目文件工具；Render 账户；按部署方式使用 MCP 或控制台"
+    },
+    {
+      "id": "official/security-best-practices",
+      "repository": "openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/security-best-practices",
+      "license": "Apache-2.0",
+      "requirements": "项目文件与检索工具；按任务运行项目测试"
+    },
+    {
+      "id": "official/security-ownership-map",
+      "repository": "openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/security-ownership-map",
+      "license": "Apache-2.0",
+      "requirements": "Git、Python、networkx；可读取的目标仓库历史"
+    },
+    {
+      "id": "official/security-threat-model",
+      "repository": "openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/security-threat-model",
+      "license": "Apache-2.0",
+      "requirements": "项目文件与检索工具；无需外部账户"
+    },
+    {
+      "id": "official/sentry",
+      "repository": "openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/sentry",
+      "license": "Apache-2.0",
+      "requirements": "Python；SENTRY_AUTH_TOKEN、组织与项目配置"
+    },
+    {
+      "id": "official/speech",
+      "repository": "openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/speech",
+      "license": "Apache-2.0",
+      "requirements": "Python、openai SDK；OPENAI_API_KEY；按处理需要使用 ffmpeg"
+    },
+    {
+      "id": "official/transcribe",
+      "repository": "openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/transcribe",
+      "license": "Apache-2.0",
+      "requirements": "Python、openai SDK；OPENAI_API_KEY；音频文件访问权限"
+    },
+    {
+      "id": "official/vercel-deploy",
+      "repository": "openai/skills",
+      "commit": "49f948faa9258a0c61caceaf225e179651397431",
+      "path": "skills/.curated/vercel-deploy",
+      "license": "Apache-2.0",
+      "requirements": "Node.js 或随包 shell 脚本所需命令；Vercel 账户或部署服务"
+    },
+    {
+      "id": "official/vercel-composition-patterns",
+      "repository": "vercel-labs/agent-skills",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "path": "skills/composition-patterns",
+      "license": "MIT",
+      "requirements": "React 项目；按项目实际版本使用 React 19 特性"
+    },
+    {
+      "id": "official/vercel-react-native-skills",
+      "repository": "vercel-labs/agent-skills",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "path": "skills/react-native-skills",
+      "license": "MIT",
+      "requirements": "React Native 或 Expo 项目；构建验证需项目对应工具链"
+    },
+    {
+      "id": "official/vercel-react-view-transitions",
+      "repository": "vercel-labs/agent-skills",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "path": "skills/react-view-transitions",
+      "license": "MIT",
+      "requirements": "使用相关 API 的 React 项目；支持 View Transition 的预览浏览器"
+    },
+    {
+      "id": "official/web-design-guidelines",
+      "repository": "vercel-labs/agent-skills",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "path": "skills/web-design-guidelines",
+      "license": "MIT",
+      "requirements": "项目文件与检索工具；交互验证需浏览器或相应 MCP"
+    },
+    {
+      "id": "official/writing-guidelines",
+      "repository": "vercel-labs/agent-skills",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "path": "skills/writing-guidelines",
+      "license": "MIT",
+      "requirements": "文件工具；写作规范已随包固定版本，无需联网获取规则"
+    },
+    {
+      "id": "official/superpowers",
+      "repository": "obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "path": "skills/using-superpowers",
+      "license": "MIT",
+      "requirements": "项目文件与终端工具；并行流程需实际可用的 subagent；PR 流程需已登录的 gh",
+      "suite": "superpowers"
+    },
+    {
+      "id": "official/superpowers-brainstorming",
+      "repository": "obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "path": "skills/brainstorming",
+      "license": "MIT",
+      "requirements": "项目文件与终端工具；并行流程需实际可用的 subagent；PR 流程需已登录的 gh",
+      "suite": "superpowers"
+    },
+    {
+      "id": "official/superpowers-writing-plans",
+      "repository": "obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "path": "skills/writing-plans",
+      "license": "MIT",
+      "requirements": "项目文件与终端工具；并行流程需实际可用的 subagent；PR 流程需已登录的 gh",
+      "suite": "superpowers"
+    },
+    {
+      "id": "official/superpowers-executing-plans",
+      "repository": "obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "path": "skills/executing-plans",
+      "license": "MIT",
+      "requirements": "项目文件与终端工具；并行流程需实际可用的 subagent；PR 流程需已登录的 gh",
+      "suite": "superpowers"
+    },
+    {
+      "id": "official/superpowers-subagent-development",
+      "repository": "obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "path": "skills/subagent-driven-development",
+      "license": "MIT",
+      "requirements": "项目文件与终端工具；并行流程需实际可用的 subagent；PR 流程需已登录的 gh",
+      "suite": "superpowers"
+    },
+    {
+      "id": "official/superpowers-parallel-agents",
+      "repository": "obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "path": "skills/dispatching-parallel-agents",
+      "license": "MIT",
+      "requirements": "项目文件与终端工具；并行流程需实际可用的 subagent；PR 流程需已登录的 gh",
+      "suite": "superpowers"
+    },
+    {
+      "id": "official/superpowers-tdd",
+      "repository": "obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "path": "skills/test-driven-development",
+      "license": "MIT",
+      "requirements": "项目文件与终端工具；并行流程需实际可用的 subagent；PR 流程需已登录的 gh",
+      "suite": "superpowers"
+    },
+    {
+      "id": "official/superpowers-debugging",
+      "repository": "obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "path": "skills/systematic-debugging",
+      "license": "MIT",
+      "requirements": "项目文件与终端工具；并行流程需实际可用的 subagent；PR 流程需已登录的 gh",
+      "suite": "superpowers"
+    },
+    {
+      "id": "official/superpowers-request-review",
+      "repository": "obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "path": "skills/requesting-code-review",
+      "license": "MIT",
+      "requirements": "项目文件与终端工具；并行流程需实际可用的 subagent；PR 流程需已登录的 gh",
+      "suite": "superpowers"
+    },
+    {
+      "id": "official/superpowers-receive-review",
+      "repository": "obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "path": "skills/receiving-code-review",
+      "license": "MIT",
+      "requirements": "项目文件与终端工具；并行流程需实际可用的 subagent；PR 流程需已登录的 gh",
+      "suite": "superpowers"
+    },
+    {
+      "id": "official/superpowers-verification",
+      "repository": "obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "path": "skills/verification-before-completion",
+      "license": "MIT",
+      "requirements": "项目文件与终端工具；并行流程需实际可用的 subagent；PR 流程需已登录的 gh",
+      "suite": "superpowers"
+    },
+    {
+      "id": "official/superpowers-worktrees",
+      "repository": "obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "path": "skills/using-git-worktrees",
+      "license": "MIT",
+      "requirements": "项目文件与终端工具；并行流程需实际可用的 subagent；PR 流程需已登录的 gh",
+      "suite": "superpowers"
+    },
+    {
+      "id": "official/superpowers-finish-branch",
+      "repository": "obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "path": "skills/finishing-a-development-branch",
+      "license": "MIT",
+      "requirements": "项目文件与终端工具；并行流程需实际可用的 subagent；PR 流程需已登录的 gh",
+      "suite": "superpowers"
+    },
+    {
+      "id": "official/superpowers-writing-skills",
+      "repository": "obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "path": "skills/writing-skills",
+      "license": "MIT",
+      "requirements": "项目文件与终端工具；并行流程需实际可用的 subagent；PR 流程需已登录的 gh",
+      "suite": "superpowers"
+    },
+    {
+      "id": "official/superpowers-session-diagnostics",
+      "repository": "obra/superpowers",
+      "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "path": "skills/diagnosing-superpowers",
+      "license": "MIT",
+      "requirements": "项目文件与终端工具；并行流程需实际可用的 subagent；PR 流程需已登录的 gh",
+      "suite": "superpowers"
+    },
+    {
+      "id": "official/ponytail",
+      "repository": "DietrichGebert/ponytail",
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "path": "skills/ponytail",
+      "license": "MIT",
+      "requirements": "项目文件与终端工具；并行流程需实际可用的 subagent；PR 流程需已登录的 gh",
+      "suite": "ponytail"
+    },
+    {
+      "id": "official/ponytail-review",
+      "repository": "DietrichGebert/ponytail",
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "path": "skills/ponytail-review",
+      "license": "MIT",
+      "requirements": "项目文件与终端工具；并行流程需实际可用的 subagent；PR 流程需已登录的 gh",
+      "suite": "ponytail"
+    },
+    {
+      "id": "official/ponytail-audit",
+      "repository": "DietrichGebert/ponytail",
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "path": "skills/ponytail-audit",
+      "license": "MIT",
+      "requirements": "项目文件与终端工具；并行流程需实际可用的 subagent；PR 流程需已登录的 gh",
+      "suite": "ponytail"
+    },
+    {
+      "id": "official/ponytail-debt",
+      "repository": "DietrichGebert/ponytail",
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "path": "skills/ponytail-debt",
+      "license": "MIT",
+      "requirements": "项目文件与终端工具；并行流程需实际可用的 subagent；PR 流程需已登录的 gh",
+      "suite": "ponytail"
+    },
+    {
+      "id": "official/ponytail-gain",
+      "repository": "DietrichGebert/ponytail",
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "path": "skills/ponytail-gain",
+      "license": "MIT",
+      "requirements": "项目文件与终端工具；并行流程需实际可用的 subagent；PR 流程需已登录的 gh",
+      "suite": "ponytail"
+    },
+    {
+      "id": "official/ponytail-help",
+      "repository": "DietrichGebert/ponytail",
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "path": "skills/ponytail-help",
+      "license": "MIT",
+      "requirements": "项目文件与终端工具；并行流程需实际可用的 subagent；PR 流程需已登录的 gh",
+      "suite": "ponytail"
+    },
+    {
+      "id": "official/ponytail-task-to-pr",
+      "repository": "DietrichGebert/ponytail",
+      "commit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "path": "skills/ponytail-task-to-pr",
+      "license": "MIT",
+      "requirements": "项目文件与终端工具；并行流程需实际可用的 subagent；PR 流程需已登录的 gh",
+      "suite": "ponytail"
+    }
+  ]
+}

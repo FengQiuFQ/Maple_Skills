@@ -1,0 +1,72 @@
+name: catalog-check
+
+on:
+  workflow_call:
+  workflow_dispatch:
+  push:
+    branches-ignore: [main]
+  pull_request:
+    paths:
+      - "skills/**"
+      - "catalog/**"
+      - "scripts/**"
+      - "tests/**"
+      - ".github/workflows/catalog-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  format-and-tools:
+    name: Catalog and helper scripts
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Validate packages
+        run: python3 scripts/library.py check
+      - name: Verify catalog, resources and deterministic helper outputs
+        run: python3 -m unittest discover -s tests -p 'test_*.py' -v
+
+  android-runtime:
+    name: Maple Code 3.0.5 parser and installer
+    needs: format-and-tools
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          path: catalog
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Build fixed-revision test index
+        working-directory: catalog
+        run: python3 scripts/library.py build --output compatibility-index.json --commit "$(git rev-parse HEAD)"
+      - name: Check out the released application, not a rewritten parser
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          repository: FengQiuFQ/Maple_Code
+          ref: e932cefc44b8bb0273bd94688c6c0f66d8587821 # v3.0.5, versionCode 2026121504
+          path: maple-code
+          persist-credentials: false
+      - name: Configure application build environment
+        uses: ./maple-code/.github/actions/setup-build
+      - name: Add catalog contract test to the application test module
+        run: cp catalog/tests/CommunityCatalogCompatibilityTest.kt maple-code/app/src/test/kotlin/io/github/mangi/eta/agent/skill/
+      - name: Test actual parser, installation, resources and slash references
+        working-directory: maple-code
+        env:
+          MAPLE_CATALOG_ROOT: ${{ github.workspace }}/catalog
+        run: ./gradlew --no-daemon --no-configuration-cache :app:testDebugUnitTest --tests '*CommunityCatalogCompatibilityTest'
+      - name: Upload compatibility reports
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7
+        with:
+          name: catalog-compatibility-reports
+          path: |
+            maple-code/app/build/reports/tests/
+            maple-code/app/build/test-results/
+            catalog/compatibility-index.json
+          if-no-files-found: ignore
+          retention-days: 14
