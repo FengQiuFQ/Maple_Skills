@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "kind": "skills",
-  "generated_at": "2026-12-13T16:21:54+00:00",
-  "commit": "45f75242ccadb634c00d816b6e53bb3546e2f00a",
+  "generated_at": "2026-12-15T17:36:08+00:00",
+  "commit": "a8b6c6e0dbbac8aae39f4ed2577ad5cdf5b5b77d",
   "repository": "FengQiuFQ/Maple_Skills",
   "scenarios": [
     "general",
@@ -15,8 +15,4683 @@
     "roleplay",
     "other"
   ],
-  "count": 4,
+  "count": 82,
   "items": [
+    {
+      "id": "official/playwright",
+      "author": "official",
+      "slug": "playwright",
+      "name": "浏览器命令行自动化",
+      "skill": "playwright",
+      "scenario": "coding",
+      "description": "使用随包 Playwright CLI 完成页面导航、表单、截图与交互复现，适用于有浏览器运行环境的终端或 MCP。",
+      "tags": [
+        "Playwright",
+        "浏览器",
+        "自动化"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/playwright",
+      "size": 26375,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 11552,
+          "sha256": "9a7110fc2d2f964038e5dc49128f908f29f47a574c961cba16085914e879cbda"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 566,
+          "sha256": "da52d7b0f18e30a4feb69da2a5db8b37dc51d02005f28bb94c0c2ef842b69662"
+        },
+        {
+          "path": "NOTICE.txt",
+          "size": 403,
+          "sha256": "417d5d3372914ecfd9fe102ac1d7dc2119253209f9718d6c222f616876c1904b"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 2002,
+          "sha256": "4b16a9c993691bf9c918489d31ea086874006682ed48d93094be30421fb3a1d3"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 4723,
+          "sha256": "b012d194d660024194852a1234fc5e7a432e54af1167432a23683142545c99ae"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "size": 313,
+          "sha256": "ddda43720fc566fffa45264be8f17f7745a3cee28d5245d41d3b963bc9967230"
+        },
+        {
+          "path": "assets/playwright-small.svg",
+          "size": 828,
+          "sha256": "f1d213c0f76735d8272c3d3e9fbf71fe7b894e2d1588907044c780f2c33a9732"
+        },
+        {
+          "path": "assets/playwright.png",
+          "size": 1730,
+          "sha256": "521669f088c838196c6c852ccc9abdd7234d8f37fc9a8a7a9af7db2d50193381"
+        },
+        {
+          "path": "references/cli.md",
+          "size": 1868,
+          "sha256": "38cc950d4d9c7f734a3096b058c630ba8ab66b72ac0b8a2e58b0713197a2fc2f"
+        },
+        {
+          "path": "references/workflows.md",
+          "size": 1864,
+          "sha256": "a2b5835a00ebee3906c146adf7f764f7718ea3f89a8702d86eaa135dfe0fc8c2"
+        },
+        {
+          "path": "scripts/playwright_cli.sh",
+          "size": 526,
+          "sha256": "aa3fdff5d0e4556177f4dfd5f04117e772aa54f94b6a2e34b6c0edf629c6b9b5"
+        }
+      ],
+      "updated_at": "2026-12-15T17:22:14Z"
+    },
+    {
+      "id": "official/algorithmic-art",
+      "author": "official",
+      "slug": "algorithmic-art",
+      "name": "生成式艺术",
+      "skill": "algorithmic-art",
+      "scenario": "other",
+      "description": "创建可复现的 p5.js 生成式艺术、粒子与流场；需要随机种子、交互参数或算法视觉作品时使用。",
+      "tags": [
+        "p5js",
+        "艺术",
+        "可视化"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/algorithmic-art",
+      "size": 108567,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 11345,
+          "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 566,
+          "sha256": "1b160ce167fd073a66a246667305bc9683f8236c93e3c8aa6b7e79e46ae8f471"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 1372,
+          "sha256": "153d49fdbb1b3fe7f5f7efad7d0aa885c0c0ca525a50d7fa3b47aa9e5c87047f"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 20452,
+          "sha256": "811071090100cd5e7e0642e70fdd8449f645236108aae6bc9cc62cb02752f17c"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "size": 46162,
+          "sha256": "a8ff7a84dee9dfb42ab448de281784387ceafdf63881b7c070ee2de7f6ed865c"
+        },
+        {
+          "path": "templates/generator_template.js",
+          "size": 7826,
+          "sha256": "9ee0f1da52ef8f7bbfde1917123654880890d43f2d388642d71eab6dd78f94c4"
+        },
+        {
+          "path": "templates/viewer.html",
+          "size": 20844,
+          "sha256": "86c79d7ce97d2599ebe4bd9b97fdeb7295c9d3ed61ceeb513cbe1b2bb5d1ce29"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/android-ui-regression",
+      "author": "official",
+      "slug": "android-ui-regression",
+      "name": "Android 界面回归验收",
+      "skill": "android-ui-regression",
+      "scenario": "phone",
+      "description": "在真实设备或模拟器按验收条件检查 Android 界面、键盘、焦点、旋转与状态反馈，并保存复现证据。",
+      "tags": [
+        "Android",
+        "UI",
+        "回归测试"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/android-ui-regression",
+      "size": 8550,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 7049,
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1501,
+          "sha256": "d4efd41c79f2153d417f3262f8591098498b69d88eeb88bc810f3f38502c726d"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/api-contract-testing",
+      "author": "official",
+      "slug": "api-contract-testing",
+      "name": "API 契约与边界测试",
+      "skill": "api-contract-testing",
+      "scenario": "coding",
+      "description": "依据 OpenAPI 或实际接口契约生成正常、错误和边界测试，核对状态码、字段、分页与幂等行为。",
+      "tags": [
+        "API",
+        "OpenAPI",
+        "测试"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/api-contract-testing",
+      "size": 8591,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 7049,
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1542,
+          "sha256": "a5d22b723eaa4a2aff50f257a0ea0a7abe23b7f741e9a80b87bc4bd4096ab41a"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/aspnet-core",
+      "author": "official",
+      "slug": "aspnet-core",
+      "name": "ASP.NET Core 开发",
+      "skill": "aspnet-core",
+      "scenario": "coding",
+      "description": "开发和评审 ASP.NET Core 应用，按随包参考资料处理 API、认证、依赖注入、测试和部署。",
+      "tags": [
+        "ASP.NET",
+        "CSharp",
+        "后端"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/aspnet-core",
+      "size": 57709,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 11357,
+          "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 567,
+          "sha256": "e272e542ba214585f7be44355f44a4d755e2438c03daeb4ce5e57074051b89df"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 3278,
+          "sha256": "2d212374ab2218c73cb7437c417b00f1fffe9ad3417e322875c50391219e8a7a"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 6230,
+          "sha256": "a5c7e6bd358424a399c63fa487efb3fec14d7e31f833e14365b26a2366bcef5d"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "size": 222,
+          "sha256": "06a421ca2f92fc86d83dc7c02e31ad5c85da8193eebbe17aa883ef274e26011a"
+        },
+        {
+          "path": "assets/dotnet-logo.png",
+          "size": 2270,
+          "sha256": "7f561a8f84ca88130803ecc8664914a4c619530836c705a4b9169704b4195d7c"
+        },
+        {
+          "path": "references/_sections.md",
+          "size": 2412,
+          "sha256": "eefa51074986d078dd108857ff1e376bf6b75935ee125ebdafef47ba53a57f19"
+        },
+        {
+          "path": "references/apis-minimal-and-controllers.md",
+          "size": 3040,
+          "sha256": "156283486289a1765d0cad6f7c296bad2f8aa45ad24d730c8ed0b845713cfee1"
+        },
+        {
+          "path": "references/data-state-and-services.md",
+          "size": 2422,
+          "sha256": "9b0f2253c77a9ade7ebd39103de8fdfe1ae0cd73f71a86936bb1f5ccde064ef4"
+        },
+        {
+          "path": "references/program-and-pipeline.md",
+          "size": 4182,
+          "sha256": "375d4e4580ce43f72f5d3d01e7c26a292eec2f43dc63c03f0200a4e24dbcd543"
+        },
+        {
+          "path": "references/realtime-grpc-and-background-work.md",
+          "size": 1896,
+          "sha256": "ba6cfd463620b608c33ed65bcc4d6b25c4ec921cc77bd2fb9379cb486a11a824"
+        },
+        {
+          "path": "references/security-and-identity.md",
+          "size": 2941,
+          "sha256": "a661dc33dc64e44f9a389d08c20f4e89f1ed62970197a3d2df35036b07884f35"
+        },
+        {
+          "path": "references/source-map.md",
+          "size": 2040,
+          "sha256": "21e11fee79253f9c0050a3fb207b91e0c44360572662b2c900a855d0a332fa93"
+        },
+        {
+          "path": "references/stack-selection.md",
+          "size": 3700,
+          "sha256": "9de61ba6c4c1fbb9b4b68d2fb6a9f3ed475feb87d912999c8a1c81911f38c8a3"
+        },
+        {
+          "path": "references/testing-performance-and-operations.md",
+          "size": 2698,
+          "sha256": "14fecd1e3f5c7a54de2e7ffdd51a91a52101da5765f1ccdfd1f6c6437dd6c8ec"
+        },
+        {
+          "path": "references/ui-blazor.md",
+          "size": 2478,
+          "sha256": "37267429839b21d084b35749550e85fa96077e06e96fef4917d558b8602afdcc"
+        },
+        {
+          "path": "references/ui-mvc.md",
+          "size": 1954,
+          "sha256": "25657bf06f9f485967cc07d9cd93b5631d4a49871cd63bd7b2ae982fb776e659"
+        },
+        {
+          "path": "references/ui-razor-pages.md",
+          "size": 1937,
+          "sha256": "3f3e2dc6e47ce6202649f28fd3143087c067048e60cb997030f8f0bc17a09f1a"
+        },
+        {
+          "path": "references/versioning-and-upgrades.md",
+          "size": 2085,
+          "sha256": "3a51900fb9046ea9c0aec738410389854ab2474950253ab0719909aaf709a840"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/chart-report",
+      "author": "official",
+      "slug": "chart-report",
+      "name": "数据图表与结论报告",
+      "skill": "chart-report",
+      "scenario": "productivity",
+      "description": "从表格或查询结果选择合适图表，核对单位、基线和统计口径，输出带证据与限制的数据报告。",
+      "tags": [
+        "图表",
+        "报告",
+        "统计"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/chart-report",
+      "size": 8540,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 7049,
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1491,
+          "sha256": "0487245782ec7dd92659a5a0bb16c8fb0964a2c5db91327c67aa507231544c29"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/cli-creator",
+      "author": "official",
+      "slug": "cli-creator",
+      "name": "命令行工具开发",
+      "skill": "cli-creator",
+      "scenario": "coding",
+      "description": "把 API、SDK 或脚本做成可组合的命令行工具，设计稳定 JSON、鉴权、分页、错误码和可测试的读写命令。",
+      "tags": [
+        "CLI",
+        "API",
+        "自动化"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/cli-creator",
+      "size": 29482,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 10776,
+          "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 567,
+          "sha256": "5cb3dd240933dfd705ca408dc2b403cf908720c14ef3355c0e4c7c555997fb80"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 1337,
+          "sha256": "95fedbaf5a0e08c7d647267dcdadf765211acd1e23ff6998afaad51b3401a7b5"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 11278,
+          "sha256": "2f26d44f361813a563f153f5086aa5207d146edd175511a8bbdba24b221d4485"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "size": 280,
+          "sha256": "356c648dcdd7e10d65df0c348175344b36f28c7da51e031010a7385124a89f4c"
+        },
+        {
+          "path": "references/agent-cli-patterns.md",
+          "size": 5244,
+          "sha256": "ac11612b780a80a97b15a5ffca23b21a182f854003911cce2363dd69b6126272"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/csv-cleaning",
+      "author": "official",
+      "slug": "csv-cleaning",
+      "name": "CSV 数据质量与清洗",
+      "skill": "csv-cleaning",
+      "scenario": "productivity",
+      "description": "检查 CSV 的编码、列结构、空值、重复列和异常行，再按明确规则生成可追溯的清洗副本。",
+      "tags": [
+        "CSV",
+        "数据清洗",
+        "编码"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/csv-cleaning",
+      "size": 10916,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 7049,
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1601,
+          "sha256": "8900a6ea2c93d19f58f321a972f3369299d57d8afb6eb224191e6bb4a15daf59"
+        },
+        {
+          "path": "scripts/profile_csv.py",
+          "size": 2266,
+          "sha256": "7dc38eb94049e08c641f6fff09a19d33d253193ba96fd9298c74050b8d4ea1e3"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/dependency-upgrade",
+      "author": "official",
+      "slug": "dependency-upgrade",
+      "name": "依赖升级与兼容性核对",
+      "skill": "dependency-upgrade",
+      "scenario": "coding",
+      "description": "根据项目清单、锁文件和官方迁移说明做范围明确的依赖升级，核对 API、运行时与构建变化。",
+      "tags": [
+        "依赖",
+        "升级",
+        "兼容性"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/dependency-upgrade",
+      "size": 8493,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 7049,
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1444,
+          "sha256": "8aeaf0326b2ee9b1001208ac27604edd4578b72daa219d9e65d4763b18e5276a"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/docx-review",
+      "author": "official",
+      "slug": "docx-review",
+      "name": "Word 文档结构与交付检查",
+      "skill": "docx-review",
+      "scenario": "productivity",
+      "description": "检查现有 Word 文档的标题结构、目录、表格、批注和修订痕迹，输出具体修改清单并验证交付副本。",
+      "tags": [
+        "DOCX",
+        "文档检查",
+        "排版"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/docx-review",
+      "size": 8541,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 7049,
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1492,
+          "sha256": "ea3d7fab73df53441685ccfc8529aa110aee21a4396c8f951a4e3a42ea00cada"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/explain-code",
+      "author": "official",
+      "slug": "explain-code",
+      "name": "沿运行链路讲解代码",
+      "skill": "explain-code",
+      "scenario": "study",
+      "description": "从入口、调用、状态变化和输出解释指定代码，用最小输入串起执行链路，适用于阅读陌生项目或学习模块。",
+      "tags": [
+        "代码阅读",
+        "架构",
+        "学习"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/explain-code",
+      "size": 8487,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 7049,
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1438,
+          "sha256": "52bf557920e76d23dcd2756d84d7340c2fb9813ad3f2322848555a293043aa77"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/file-organizer",
+      "author": "official",
+      "slug": "file-organizer",
+      "name": "文件分类与重名检查",
+      "skill": "file-organizer",
+      "scenario": "productivity",
+      "description": "先生成按扩展名归类的只读文件计划，检查目标冲突和作用范围，再按用户要求执行并验证文件整理。",
+      "tags": [
+        "文件整理",
+        "重名",
+        "批处理"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/file-organizer",
+      "size": 10399,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 7049,
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1514,
+          "sha256": "de935786594efde7fb60c0d59eaaa61e2d11b10006e960974fb4dd5a526721a2"
+        },
+        {
+          "path": "scripts/plan_files.py",
+          "size": 1836,
+          "sha256": "76f29a53aa527cf0d21533c442f97e71bdd5a1a0515bf0116095552af271228e"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/frontend-design",
+      "author": "official",
+      "slug": "frontend-design",
+      "name": "前端视觉设计",
+      "skill": "frontend-design",
+      "scenario": "coding",
+      "description": "设计和实现有明确视觉方向的网页与组件；适用于新界面、视觉重做及响应式布局，不替换项目既有组件约束。",
+      "tags": [
+        "前端",
+        "UI",
+        "设计"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/frontend-design",
+      "size": 68108,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 10174,
+          "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 566,
+          "sha256": "195cdb6790817f327a74bb0acb7e5401376d3680bbc82dab22650b4d61e192d8"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 972,
+          "sha256": "2bcd42e112f2b1bef05daa73a8a052be63ed56d25d3e3d433c5dc729ff547c9c"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 10234,
+          "sha256": "0b2758405ca22d04a67020d2c7c7b3942b8724487f790bba497a8b8600dd5c73"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "size": 46162,
+          "sha256": "a8ff7a84dee9dfb42ab448de281784387ceafdf63881b7c070ee2de7f6ed865c"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/gh-address-comments",
+      "author": "official",
+      "slug": "gh-address-comments",
+      "name": "GitHub 评审意见处理",
+      "skill": "gh-address-comments",
+      "scenario": "coding",
+      "description": "定位当前 GitHub PR 的评审意见，逐条关联代码、落实修复并记录回复依据。",
+      "tags": [
+        "GitHub",
+        "PR",
+        "代码评审"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/gh-address-comments",
+      "size": 25090,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 11357,
+          "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 575,
+          "sha256": "16c3a76bba63d176c915521f6b15a67944665c6d94c7a9c9e00d7653326594c9"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 1520,
+          "sha256": "a1e9829ddc7309b13b6597feb8f9c01c597af1e4e12e991cabb69d8cb2718e79"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 2107,
+          "sha256": "285b3d8469011e0c73ad0b3b9743e72141b734160522c9e27fcd7af875692fb2"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "size": 303,
+          "sha256": "12cf845a78254dde85e60eefb45a60e6ce2129d321f3e1d691d4ebca9a140861"
+        },
+        {
+          "path": "assets/github-small.svg",
+          "size": 853,
+          "sha256": "ee05e92d373d4d84f4612af3c1090ef67698d421bbe30896a4ed5a00cb86a069"
+        },
+        {
+          "path": "assets/github.png",
+          "size": 1838,
+          "sha256": "d55a9baa41798d8b5108e3058df3a5bda09914ea9fd73b49929cc38a8832424f"
+        },
+        {
+          "path": "scripts/fetch_comments.py",
+          "size": 6537,
+          "sha256": "d7bc64f6b26f7482f9ca9dd7c923a5b8b20e1ef13491ae2d9052cd208a7c1ad1"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/gh-fix-ci",
+      "author": "official",
+      "slug": "gh-fix-ci",
+      "name": "GitHub Actions 故障定位",
+      "skill": "gh-fix-ci",
+      "scenario": "coding",
+      "description": "读取 PR 检查、GitHub Actions 日志和失败作业，提取可复现原因后修复并重新验证。",
+      "tags": [
+        "GitHub",
+        "CI",
+        "测试"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/gh-fix-ci",
+      "size": 35465,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 10776,
+          "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 565,
+          "sha256": "7e9160749c9c6590b61b525d46cd4ec9559640a46972d402040f4c18ab04f643"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 1584,
+          "sha256": "d2f659ea16d5f5b120b62ac61bf987734ed55d2958cd1abde15f2e8b26644ca3"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 4325,
+          "sha256": "b847ed0359429fd7a564040d95a216c49e8f5e737f54be73b237c0827e96ebab"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "size": 302,
+          "sha256": "36f73b9450504983d1647c960689596f59bf9147c14b1b43162912ed7ada9af6"
+        },
+        {
+          "path": "assets/github-small.svg",
+          "size": 853,
+          "sha256": "ee05e92d373d4d84f4612af3c1090ef67698d421bbe30896a4ed5a00cb86a069"
+        },
+        {
+          "path": "assets/github.png",
+          "size": 1838,
+          "sha256": "d55a9baa41798d8b5108e3058df3a5bda09914ea9fd73b49929cc38a8832424f"
+        },
+        {
+          "path": "scripts/inspect_pr_checks.py",
+          "size": 15222,
+          "sha256": "9459e5b03f86785d184a83e5cd8d621b832e918ec04158a2962d867785812c6c"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/git-conflict-resolution",
+      "author": "official",
+      "slug": "git-conflict-resolution",
+      "name": "Git 合并冲突处理",
+      "skill": "git-conflict-resolution",
+      "scenario": "coding",
+      "description": "根据当前 merge 或 rebase 状态理解冲突两侧意图，做最小合并并核对测试与最终差异。",
+      "tags": [
+        "Git",
+        "合并",
+        "冲突"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/git-conflict-resolution",
+      "size": 8478,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 7049,
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1429,
+          "sha256": "703653d3f7bf9995b558354888cb61bbbf036b32b44a0948493dc494e37e16e7"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/internal-comms",
+      "author": "official",
+      "slug": "internal-comms",
+      "name": "团队沟通与项目通报",
+      "skill": "internal-comms",
+      "scenario": "writing",
+      "description": "根据真实项目材料起草进度通报、内部公告与 FAQ，按沟通类型选用随包模板。",
+      "tags": [
+        "团队沟通",
+        "项目通报",
+        "FAQ"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/internal-comms",
+      "size": 71463,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 11345,
+          "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 565,
+          "sha256": "7b64aa7ed5a4971e6426ba0f96039b45d4a538219ac7f1a13c82c9bfc1c84c4d"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 1651,
+          "sha256": "f7568455931d6f4dd22552a540c47d545ead8c2b48068a30dc3c0e99d68e41bc"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 2203,
+          "sha256": "ea77e8e48fd2a2c70079c41f544e57fb057083e32e554380c31cdfdeb67f2db5"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "size": 46162,
+          "sha256": "a8ff7a84dee9dfb42ab448de281784387ceafdf63881b7c070ee2de7f6ed865c"
+        },
+        {
+          "path": "examples/3p-updates.md",
+          "size": 3274,
+          "sha256": "087e4363c0f3513728a7e695eeb9ead5c3ecd12a4681b59340691180e65b68fc"
+        },
+        {
+          "path": "examples/company-newsletter.md",
+          "size": 3295,
+          "sha256": "30f81cfbdb03858a006169c72169024089c7c5d3d32611d337782da4f38c86b5"
+        },
+        {
+          "path": "examples/faq-answers.md",
+          "size": 2366,
+          "sha256": "5ecd3356cd6666937f2ebefa753253edfdbdca15e368d07baf398bfcced72484"
+        },
+        {
+          "path": "examples/general-comms.md",
+          "size": 602,
+          "sha256": "4d3a4bb198a77626bcf018e96b2b45a2dbabed172d4ade0fcd70d23ae8a47a47"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/json-transform",
+      "author": "official",
+      "slug": "json-transform",
+      "name": "JSON 与 JSONL 转换核验",
+      "skill": "json-transform",
+      "scenario": "productivity",
+      "description": "验证 JSON 或 JSONL 的结构，明确字段映射后做筛选、展开、合并与格式转换，并核对记录数量。",
+      "tags": [
+        "JSON",
+        "JSONL",
+        "数据转换"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/json-transform",
+      "size": 10116,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 7049,
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1567,
+          "sha256": "ab67802de91da58039abecedf50e9f79ee336a775e6c6edc9843b13ebfe6f21c"
+        },
+        {
+          "path": "scripts/validate_jsonl.py",
+          "size": 1500,
+          "sha256": "26db847b98253daf0f70a63b00b4d1202e4703b648fa78607e61c7a6e53edc15"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/jupyter-notebook",
+      "author": "official",
+      "slug": "jupyter-notebook",
+      "name": "Jupyter 实验与教程",
+      "skill": "jupyter-notebook",
+      "scenario": "study",
+      "description": "用随包模板生成或整理可从头执行的 Jupyter Notebook，支持实验分析和教学演示两类结构。",
+      "tags": [
+        "Jupyter",
+        "Python",
+        "Notebook"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/jupyter-notebook",
+      "size": 34814,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 10776,
+          "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 572,
+          "sha256": "7a2a1c0059ed1a45e65dfe505b564900cf5b1b46e3f71f291b161f41de847c27"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 2530,
+          "sha256": "88aeef2bab575effacce934c416247419ed8167f810d0eaabf01df2f69d9523f"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 5027,
+          "sha256": "85c3974eac375b28761eb7cbf2d8628b63df8116f38bdaae140c832a50b31c24"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "size": 325,
+          "sha256": "3a2d6a8f9ed10e18f6caa66aeb26a02305bc61f36fc4b333c904e02f9988fb9c"
+        },
+        {
+          "path": "assets/experiment-template.ipynb",
+          "size": 2570,
+          "sha256": "25f85914103cd84244e20ef378f59097479c72481cd18d3a931354d107c3f300"
+        },
+        {
+          "path": "assets/jupyter-small.svg",
+          "size": 1043,
+          "sha256": "a36bd27bef3775f111309241754b386db81e7d356f07672190e2fcb24478a250"
+        },
+        {
+          "path": "assets/jupyter.png",
+          "size": 2713,
+          "sha256": "852fd5468885bb176d266d547e61684792332e44a88cfbc8cd07323937040ccb"
+        },
+        {
+          "path": "assets/tutorial-template.ipynb",
+          "size": 2490,
+          "sha256": "704a809c09c7c9e6e5c437860df95524412b50c58571a14204610d73e0744765"
+        },
+        {
+          "path": "references/experiment-patterns.md",
+          "size": 699,
+          "sha256": "1ff9c04281c01e8e2209bde9f1fd910b8e4b620dd1f1f040e2101f1d88513a91"
+        },
+        {
+          "path": "references/notebook-structure.md",
+          "size": 726,
+          "sha256": "9aa9208785129f2493a54f92faa8ee6085c72f91b33bad8ecb1f5f2c3490c23b"
+        },
+        {
+          "path": "references/quality-checklist.md",
+          "size": 572,
+          "sha256": "ed01afe6ff47714d85935d11053b64c414772f02250fdc604e3fca65e5139136"
+        },
+        {
+          "path": "references/tutorial-patterns.md",
+          "size": 685,
+          "sha256": "8c194bb640de2fb7747e3db87006ecec5219252d301f53670975dbb5310ff659"
+        },
+        {
+          "path": "scripts/new_notebook.py",
+          "size": 4086,
+          "sha256": "a004e2ea3115edb24313928be0be6d1dc07e571d7ca6c1b24375f0569c616d2f"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/localization-review",
+      "author": "official",
+      "slug": "localization-review",
+      "name": "应用多语言资源核验",
+      "skill": "localization-review",
+      "scenario": "translation",
+      "description": "检查应用多语言资源的缺失键、格式参数、复数、转义和术语一致性，定位到具体资源文件。",
+      "tags": [
+        "本地化",
+        "Android",
+        "占位符"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/localization-review",
+      "size": 8566,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 7049,
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1517,
+          "sha256": "a78fbe4d2d6493f7171ca385bf10bb2dc024a9f2967408cc5c8763be8203284d"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/log-analysis",
+      "author": "official",
+      "slug": "log-analysis",
+      "name": "结构化日志关联分析",
+      "skill": "log-analysis",
+      "scenario": "coding",
+      "description": "关联结构化日志、请求 ID、时间线与部署版本，定位故障最早异常点并给出最小验证步骤。",
+      "tags": [
+        "日志",
+        "Trace",
+        "故障定位"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/log-analysis",
+      "size": 8531,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 7049,
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1482,
+          "sha256": "7869d7837baf81f0385555b611f130a28cb52ba5614f175b8e062b06825ecdec"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/markdown-to-document",
+      "author": "official",
+      "slug": "markdown-to-document",
+      "name": "Markdown 文档导出",
+      "skill": "markdown-to-document",
+      "scenario": "productivity",
+      "description": "将 Markdown 转成 Word、PDF 或 HTML，处理标题、代码、表格、图片与中文字体，保留可复现的导出参数。",
+      "tags": [
+        "Markdown",
+        "DOCX",
+        "PDF"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/markdown-to-document",
+      "size": 8582,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 7049,
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1533,
+          "sha256": "54f3950e34433f438c0cd815ffc7acf993ba700b86ebdacbd3defca7f0c08b27"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/mcp-builder",
+      "author": "official",
+      "slug": "mcp-builder",
+      "name": "MCP 服务开发",
+      "skill": "mcp-builder",
+      "scenario": "coding",
+      "description": "构建和测试 MCP 服务，设计工具参数、错误处理与分页，支持 Python 或 TypeScript 的 stdio 与 HTTP 服务。",
+      "tags": [
+        "MCP",
+        "Python",
+        "TypeScript"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/mcp-builder",
+      "size": 208952,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 11345,
+          "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 562,
+          "sha256": "7b194aeea3b61ecb61fc9d1f4283906f097577107608947da460e41a2eee0e37"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 2303,
+          "sha256": "cdd81fa0f200945c05bbc91f1199e51a13efc60bc2ae9f554f3d8284c721db64"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 11895,
+          "sha256": "66b730f53afd4e996cb81e7c3892f0be79dce0e5da161566b285be7df6c4f4a0"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "size": 46162,
+          "sha256": "a8ff7a84dee9dfb42ab448de281784387ceafdf63881b7c070ee2de7f6ed865c"
+        },
+        {
+          "path": "reference/evaluation.md",
+          "size": 21663,
+          "sha256": "8c99479f8a2d22a636c38e274537aac3610879e26f34e0709825077c4576f427"
+        },
+        {
+          "path": "reference/mcp_best_practices.md",
+          "size": 7330,
+          "sha256": "80fb4369a349447cf18ecdd7494fe7938b6065377e9f08c077cec411093a3007"
+        },
+        {
+          "path": "reference/node_mcp_server.md",
+          "size": 28745,
+          "sha256": "ee3c95d812e450f6168b734390d0c9ef6f8ebeef041d73a122c972dfbd4d476a"
+        },
+        {
+          "path": "reference/node_mcp_server_v2.md",
+          "size": 35171,
+          "sha256": "49b2fe48f33910b743ae3a56353fffa5d5f252f531053f24f2da4e5914c0d3aa"
+        },
+        {
+          "path": "reference/python_mcp_server.md",
+          "size": 25099,
+          "sha256": "2da52f77e675191014ca2e146a4b95aa04d0ca7dd7e2b100322df15ade685e80"
+        },
+        {
+          "path": "scripts/connections.py",
+          "size": 4875,
+          "sha256": "9403668a2041568772082a8b334122c1f88daf0541fb393af4522d0094a47a6e"
+        },
+        {
+          "path": "scripts/evaluation.py",
+          "size": 12579,
+          "sha256": "49ed1d17cdce5da101b210197740713f49b935c29d4f339542a14b132658e6f7"
+        },
+        {
+          "path": "scripts/example_evaluation.xml",
+          "size": 1194,
+          "sha256": "9272b348ddcc4b06ba562367ccd0770e018158c0068ac5116d5e34aaeff8777a"
+        },
+        {
+          "path": "scripts/requirements.txt",
+          "size": 29,
+          "sha256": "d5d7558b2368ecea9dfeed7d1fbc71ee9e0750bebd1282faa527d528a344c3c7"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/mcp-connection-diagnostics",
+      "author": "official",
+      "slug": "mcp-connection-diagnostics",
+      "name": "MCP 连接与工具调用诊断",
+      "skill": "mcp-connection-diagnostics",
+      "scenario": "coding",
+      "description": "按初始化、工具发现和单次调用链路诊断 MCP stdio、Streamable HTTP 与旧 SSE 的连接及显示问题。",
+      "tags": [
+        "MCP",
+        "stdio",
+        "HTTP"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/mcp-connection-diagnostics",
+      "size": 8786,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 7049,
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1737,
+          "sha256": "204ffb6764da1fbdaeb93607b626d987e23d264e84b423ec31279c577714d6d4"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/meeting-minutes",
+      "author": "official",
+      "slug": "meeting-minutes",
+      "name": "会议纪要与行动项",
+      "skill": "meeting-minutes",
+      "scenario": "productivity",
+      "description": "从转写或会议记录提炼议题、决定、待办和未决问题，保留负责人、期限及时间戳证据。",
+      "tags": [
+        "会议",
+        "纪要",
+        "行动项"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/meeting-minutes",
+      "size": 8519,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 7049,
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1470,
+          "sha256": "08383326f7ed997a878df6812f44617530150f2b888f164af0127cb71dec1807"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/netlify-deploy",
+      "author": "official",
+      "slug": "netlify-deploy",
+      "name": "Netlify 项目部署",
+      "skill": "netlify-deploy",
+      "scenario": "coding",
+      "description": "检查构建配置并通过 Netlify CLI 部署网站，区分预览与正式发布，返回真实部署地址和日志。",
+      "tags": [
+        "Netlify",
+        "部署",
+        "Web"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/netlify-deploy",
+      "size": 36852,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 10776,
+          "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 570,
+          "sha256": "8926e9aa7f11bc5a64ec41e96f187a1896f74ce7addc2af13a68553d32218eca"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 1752,
+          "sha256": "e1e5022761fc87a98213db67c3243b420f4de1b2d52c2f23e31c7dbdd963899a"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 7886,
+          "sha256": "1dca6c968b34079a4811835aa835641c84f27bf910bae92a9f8015cb74d7a8ea"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "size": 318,
+          "sha256": "7d3acb1ee5376c98f3366401cd413200a4aab82af48bbe97382565dcdd04870f"
+        },
+        {
+          "path": "assets/netlify-small.svg",
+          "size": 1291,
+          "sha256": "a2d9b9b5087c840247eb8e8360120ce9a20780c5470519b7703f49e920f780cd"
+        },
+        {
+          "path": "assets/netlify.png",
+          "size": 933,
+          "sha256": "ffbeef6d0af29a9c52f84297630f57c2c8ae86c1771458b24ad19795c4811160"
+        },
+        {
+          "path": "references/cli-commands.md",
+          "size": 2652,
+          "sha256": "a24b08401b8c796e4a58933a71441b3341b61afc840d690d9127b27ab00cfe05"
+        },
+        {
+          "path": "references/deployment-patterns.md",
+          "size": 6702,
+          "sha256": "fdb8c3b96fe03099826e4207b4933df3ff97571415f5e283567979bdc86cdc85"
+        },
+        {
+          "path": "references/netlify-toml.md",
+          "size": 3972,
+          "sha256": "436ea3c2e0ce04abb34895db993d91b8660423977d9c52a89f2dfa014cad0b9c"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/ocr-extract",
+      "author": "official",
+      "slug": "ocr-extract",
+      "name": "图片文字与表格提取",
+      "skill": "ocr-extract",
+      "scenario": "productivity",
+      "description": "从截图、照片或扫描件提取文字与表格，处理方向、语言、识别疑点和字段校验，保留位置依据。",
+      "tags": [
+        "OCR",
+        "图片",
+        "表格"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/ocr-extract",
+      "size": 8514,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 7049,
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1465,
+          "sha256": "54f118a61e03258e274cb24697b5295195cecb5cf95c06a4e8c98c870e3625b8"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/openai-docs",
+      "author": "official",
+      "slug": "openai-docs",
+      "name": "OpenAI API 文档检索",
+      "skill": "openai-docs",
+      "scenario": "coding",
+      "description": "依据官方文档回答 OpenAI API、模型与开发工具问题；优先使用文档 MCP，缺少时检索官方站点。",
+      "tags": [
+        "OpenAI",
+        "API",
+        "文档"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/openai-docs",
+      "size": 82916,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 10776,
+          "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 567,
+          "sha256": "d91e30dbb0239315c5eb6e236b19912f4bc78790545d3d8d8c60b5a09a8078eb"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 2298,
+          "sha256": "7d89135e8d8427277b76814bb715395d93efd78c9acf49aec736522919e8fec0"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 18935,
+          "sha256": "8e7c2ea986e7fecf8ac7c2b0ec1a809730a8162912d1b5005bb942a3d2a7a0ce"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "size": 598,
+          "sha256": "004c73f6e01409cfd7db699e815f5fed4ced3b63dd2cc25874f6791eae7fd4bc"
+        },
+        {
+          "path": "assets/openai-small.svg",
+          "size": 1091,
+          "sha256": "45be1f0757eb18889eefb1e7db79668ef46a275dc4e0e78e8df5ebd7f6cdeadc"
+        },
+        {
+          "path": "assets/openai.png",
+          "size": 1429,
+          "sha256": "156cc84d7332bfe95b310350bd470b690d22aa33d65340cc6c2e06022946194c"
+        },
+        {
+          "path": "references/latest-model.md",
+          "size": 2028,
+          "sha256": "b53eabc8f3204aabe793eccb729fce21eb26709fccb9be85d3a674b0fefb7c6e"
+        },
+        {
+          "path": "references/prompting-guide.md",
+          "size": 14338,
+          "sha256": "ecdf49b4a824a87367c7a6ec3c0218e2c5783dff951b30a101c3b6a95152aafa"
+        },
+        {
+          "path": "references/upgrade-guide.md",
+          "size": 11308,
+          "sha256": "563784eb13ad1b44c3a592f940aa7ac2086ebeb97df3f4a09ba038b2f1564d39"
+        },
+        {
+          "path": "scripts/fetch-codex-manual.mjs",
+          "size": 16085,
+          "sha256": "f53eb6d2f286e9efcc397e8bee93a938e37296c90953e4e06e94899ef1b6c363"
+        },
+        {
+          "path": "scripts/resolve-latest-model-info.js",
+          "size": 3463,
+          "sha256": "3fc420a12ab1a344ac49b852138f599d01e3ac561ec86426ba161f42a03d3e52"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/pdf-toolkit",
+      "author": "official",
+      "slug": "pdf-toolkit",
+      "name": "PDF 处理工具箱",
+      "skill": "pdf-toolkit",
+      "scenario": "productivity",
+      "description": "拆分、合并、提取和填写 PDF，按任务选择随包脚本；作为内置 PDF Skill 的可选进阶工具包。",
+      "tags": [
+        "PDF",
+        "OCR",
+        "表单"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/pdf-toolkit",
+      "size": 118581,
+      "files": [
+        {
+          "path": "FORMS.md",
+          "size": 11857,
+          "sha256": "d5df5757e23634cd8a1a37e092af6c3b3b63afb3fd3ce86337fce9017cc3ee9f"
+        },
+        {
+          "path": "LICENSE.txt",
+          "size": 11357,
+          "sha256": "58d1e17ffe5109a7ae296caafcadfdbe6a7d176f0bc4ab01e12a689b0499d8bd"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 554,
+          "sha256": "45872f4fdaabe0710e68e9e58f062f6a0e93bb43f0b8080b3cfc3d55cb078fca"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 2609,
+          "sha256": "b0c0cf6ad49789294ea8d4bdbc8a0aec5263ad44535df559628f4ad0dd6398a8"
+        },
+        {
+          "path": "REFERENCE.md",
+          "size": 16724,
+          "sha256": "07af9a8f59e77e88fe9b238a403348244f38a4771c54911c412716d8f88f0ea9"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 8711,
+          "sha256": "7cc46a94d406a3b3c98bfbc473032b43c665428c90e06d6b8058a1be72f34868"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "size": 46162,
+          "sha256": "a8ff7a84dee9dfb42ab448de281784387ceafdf63881b7c070ee2de7f6ed865c"
+        },
+        {
+          "path": "scripts/check_bounding_boxes.py",
+          "size": 2774,
+          "sha256": "0ced522402dd7b3c82a0be9518cf4e485fa9cc0467d7beab6ddb04cb36fcc3e1"
+        },
+        {
+          "path": "scripts/check_fillable_fields.py",
+          "size": 268,
+          "sha256": "1fe10b9980a5493c9bbec8c20630c603eaa475b45403751c08f26738736647b8"
+        },
+        {
+          "path": "scripts/convert_pdf_to_images.py",
+          "size": 1008,
+          "sha256": "7f58e292a67e18a8ff000d30bad2469389546731f7e8a698cc1d0aed001ea15d"
+        },
+        {
+          "path": "scripts/create_validation_image.py",
+          "size": 1258,
+          "sha256": "8fa9fd7962c9f940045b81cf6b991e7c1057c1838e3f9cc6d305007a222ffebf"
+        },
+        {
+          "path": "scripts/extract_form_field_info.py",
+          "size": 4300,
+          "sha256": "bb235b36f497bbb1c7c6821cecf527bbba7213520de11219da99f7b13a38c109"
+        },
+        {
+          "path": "scripts/extract_form_structure.py",
+          "size": 3945,
+          "sha256": "6814e3fe8f78c2b16d766c132b5a727ff7a31b71d76a7d46bd6e40fe50bc97c5"
+        },
+        {
+          "path": "scripts/fill_fillable_fields.py",
+          "size": 3819,
+          "sha256": "d140872c2e92e41b1e05370ae8d270c5b7f5ebdf55d9905f03bc974a9c708ff5"
+        },
+        {
+          "path": "scripts/fill_pdf_form_with_annotations.py",
+          "size": 3235,
+          "sha256": "8a56e063a49ed53c0b0e1d312ecf8023af76816ed139486ec3b539873de202fd"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/phone-data-entry",
+      "author": "official",
+      "slug": "phone-data-entry",
+      "name": "手机表单与批量录入",
+      "skill": "phone-data-entry",
+      "scenario": "phone",
+      "description": "把用户提供的数据准确录入手机表单，处理字段映射、重复记录、键盘与提交后的结果核对。",
+      "tags": [
+        "表单",
+        "数据录入",
+        "手机操控"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/phone-data-entry",
+      "size": 8498,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 7049,
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1449,
+          "sha256": "4a3989bb5f058947585d14fc3fc848b007e808eb0cccb037fdfa877e617776c0"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/phone-workflow",
+      "author": "official",
+      "slug": "phone-workflow",
+      "name": "手机多步骤任务编排",
+      "skill": "phone-workflow",
+      "scenario": "phone",
+      "description": "使用当前可用的手机工具或 GUI 完成多步骤操作，逐步观察真实状态并避免重复执行。",
+      "tags": [
+        "手机操控",
+        "自动化",
+        "状态验证"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/phone-workflow",
+      "size": 8552,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 7049,
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1503,
+          "sha256": "f13b65fb09a544577c14e3cb0945bfa2896ee3c622e5813d9f6db6b2977b1dd9"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/ponytail",
+      "author": "official",
+      "slug": "ponytail",
+      "name": "Ponytail · 最小完整实现",
+      "skill": "ponytail",
+      "scenario": "coding",
+      "description": "Ponytail：用 Ponytail 的复用与精简原则完成编程任务，支持 lite、full、ultra；保留必要验证和错误处理。",
+      "tags": [
+        "Ponytail",
+        "工程工作流",
+        "编程"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/ponytail",
+      "size": 10290,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1071,
+          "sha256": "fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 467,
+          "sha256": "fb3ef7af74ef5f5e26d4824966945829cdf583c6b940d53a2c97760683ec09a5"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 1259,
+          "sha256": "74e80930ff5b2c48f49457abbb0669d88587cef97729372574b39b1413afcccd"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 4036,
+          "sha256": "ec2225e3d3ef70e7cad8b97b0a83d1cc25695536f6bdecb0a8775e5b45ae8639"
+        },
+        {
+          "path": "references/maple-runtime.md",
+          "size": 2301,
+          "sha256": "c974dae10f392edee23b6b147d4e6fea8962049e563c7663050d0fe221458439"
+        },
+        {
+          "path": "references/suite-index.md",
+          "size": 1156,
+          "sha256": "fc8f55db65446d3c9f1aa9dba1e637d05153c492054fdfea78aacc1034f7044f"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/ponytail-audit",
+      "author": "official",
+      "slug": "ponytail-audit",
+      "name": "Ponytail · 全仓质量审计",
+      "skill": "ponytail-audit",
+      "scenario": "coding",
+      "description": "Ponytail：只读梳理整个仓库的入口、数据流和负载，给出带位置、影响与修复建议的分级审计。",
+      "tags": [
+        "Ponytail",
+        "工程工作流",
+        "编程"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/ponytail-audit",
+      "size": 12110,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1071,
+          "sha256": "fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 473,
+          "sha256": "5150e5961ef1baf39367128213261f82c99de8eca38ad591a5b1b676a1625c5a"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 1195,
+          "sha256": "e67c3f93d861e3721ef68f54fe7f145f3b1f391290d47d9fbed67924f2aad1fd"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 5914,
+          "sha256": "7efc4a834d65bf4dffa46a208299087c4d788a2a17c6506f4b3eed70a21ad138"
+        },
+        {
+          "path": "references/maple-runtime.md",
+          "size": 2301,
+          "sha256": "c974dae10f392edee23b6b147d4e6fea8962049e563c7663050d0fe221458439"
+        },
+        {
+          "path": "references/suite-index.md",
+          "size": 1156,
+          "sha256": "fc8f55db65446d3c9f1aa9dba1e637d05153c492054fdfea78aacc1034f7044f"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/ponytail-debt",
+      "author": "official",
+      "slug": "ponytail-debt",
+      "name": "Ponytail · 技术债台账",
+      "skill": "ponytail-debt",
+      "scenario": "coding",
+      "description": "Ponytail：提取 shortcut 与历史 ponytail 注释，汇总有证据的技术债、适用上限和升级条件。",
+      "tags": [
+        "Ponytail",
+        "工程工作流",
+        "编程"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/ponytail-debt",
+      "size": 8442,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1071,
+          "sha256": "fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 472,
+          "sha256": "616a016ae7caad2b11c91b8f2f18e618c44a775c7ede539df57944767b65e0ff"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 1040,
+          "sha256": "ed70ebcf69b2d1ff38d57f6fe5a125e0f864ae5b5b493e32dfd816740d0495f0"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 2402,
+          "sha256": "55b7490b6aae89e7f64047eb60312864ecaa099d21ce350be06cf11a6ad720c9"
+        },
+        {
+          "path": "references/maple-runtime.md",
+          "size": 2301,
+          "sha256": "c974dae10f392edee23b6b147d4e6fea8962049e563c7663050d0fe221458439"
+        },
+        {
+          "path": "references/suite-index.md",
+          "size": 1156,
+          "sha256": "fc8f55db65446d3c9f1aa9dba1e637d05153c492054fdfea78aacc1034f7044f"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/ponytail-gain",
+      "author": "official",
+      "slug": "ponytail-gain",
+      "name": "Ponytail · 上游基准说明",
+      "skill": "ponytail-gain",
+      "scenario": "coding",
+      "description": "Ponytail：展示随包固定版本的 Ponytail 上游基准及其测量范围，不把它当作当前项目的实测收益。",
+      "tags": [
+        "Ponytail",
+        "工程工作流",
+        "编程"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/ponytail-gain",
+      "size": 45619,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1071,
+          "sha256": "fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 472,
+          "sha256": "91c42270e0f9fd0f0869c4d6994c353174d5e30d0e24affb17c7e2ab587cc7b3"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 2248,
+          "sha256": "45b055294dc46fbdc50449dd0d006e9ab63253171e63ff7d4b5d6a5c37951119"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 2835,
+          "sha256": "324ec00ca84335c32487d95f21c5f4f3da5e21cbeac20fb32dcbb3b89bb15b73"
+        },
+        {
+          "path": "references/benchmark.md",
+          "size": 11095,
+          "sha256": "da3c5ffcc7d571fb8db8cfedb0e24867db0661859815172d4fbf2290d2bf8594"
+        },
+        {
+          "path": "references/maple-runtime.md",
+          "size": 2301,
+          "sha256": "c974dae10f392edee23b6b147d4e6fea8962049e563c7663050d0fe221458439"
+        },
+        {
+          "path": "references/related/benchmarks/agentic/README.md",
+          "size": 12215,
+          "sha256": "1e8f65e907a7159ea81e3f054de0e956beb954ce15f5a436cdf793c76fc6a0fe"
+        },
+        {
+          "path": "references/related/benchmarks/results/2026-06-18-agentic.md",
+          "size": 12226,
+          "sha256": "fe274964a4f2b9801e67ba956eef3a029c472aa5693b7e0643c83bd406f9ee6f"
+        },
+        {
+          "path": "references/suite-index.md",
+          "size": 1156,
+          "sha256": "fc8f55db65446d3c9f1aa9dba1e637d05153c492054fdfea78aacc1034f7044f"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/ponytail-help",
+      "author": "official",
+      "slug": "ponytail-help",
+      "name": "Ponytail · 套件使用说明",
+      "skill": "ponytail-help",
+      "scenario": "coding",
+      "description": "Ponytail：查看 Maple Code 中 Ponytail 的等级、七个子 Skill 与直接引用方式，不安装桌面插件界面。",
+      "tags": [
+        "Ponytail",
+        "工程工作流",
+        "编程"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/ponytail-help",
+      "size": 7587,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1071,
+          "sha256": "fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 472,
+          "sha256": "764b9e80bf3bd8462a16b3ed200aa10482c117aab6e4634554d518621a4e7f71"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 975,
+          "sha256": "5dd517e7b7403878969e41c305cbcfb0b6e2c0b583d61eec4d25e69e4d13eaae"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1612,
+          "sha256": "de251a82bfa94ea359ae179b5bb30aa308ef88bd105deeba3c83fddc850a2b86"
+        },
+        {
+          "path": "references/maple-runtime.md",
+          "size": 2301,
+          "sha256": "c974dae10f392edee23b6b147d4e6fea8962049e563c7663050d0fe221458439"
+        },
+        {
+          "path": "references/suite-index.md",
+          "size": 1156,
+          "sha256": "fc8f55db65446d3c9f1aa9dba1e637d05153c492054fdfea78aacc1034f7044f"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/ponytail-review",
+      "author": "official",
+      "slug": "ponytail-review",
+      "name": "Ponytail · 变更代码评审",
+      "skill": "ponytail-review",
+      "scenario": "coding",
+      "description": "Ponytail：评审真实差异及受影响调用方，按正确性、边界、测试、性能和精简机会排序问题。",
+      "tags": [
+        "Ponytail",
+        "工程工作流",
+        "编程"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/ponytail-review",
+      "size": 12009,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1071,
+          "sha256": "fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 474,
+          "sha256": "92a8edb887aac2a8b29308f3f4fa40d76f768e72ced1687f66cf4bde3e5174fd"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 1223,
+          "sha256": "49b7bad1175d8a4adbbcb48f2145cd2418a355b814913a7a6ee6a49591e88ea3"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 5784,
+          "sha256": "ab1c75ba24e9696da4db6c12c161772e675925434abe64362ef53c702644589a"
+        },
+        {
+          "path": "references/maple-runtime.md",
+          "size": 2301,
+          "sha256": "c974dae10f392edee23b6b147d4e6fea8962049e563c7663050d0fe221458439"
+        },
+        {
+          "path": "references/suite-index.md",
+          "size": 1156,
+          "sha256": "fc8f55db65446d3c9f1aa9dba1e637d05153c492054fdfea78aacc1034f7044f"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/ponytail-task-to-pr",
+      "author": "official",
+      "slug": "ponytail-task-to-pr",
+      "name": "Ponytail · 任务到已评审 PR",
+      "skill": "ponytail-task-to-pr",
+      "scenario": "coding",
+      "description": "Ponytail：仅在用户明确点名此流程时，从任务、隔离分支、代码和测试推进到 GitHub PR 与有界评审循环，保留用户合并决定。",
+      "tags": [
+        "Ponytail",
+        "工程工作流",
+        "编程"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/ponytail-task-to-pr",
+      "size": 14987,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1071,
+          "sha256": "fb1bc6909ac3ef82d5c22106e32ef682b0cff66788fa915fb9b53b15c9d2f3ab"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 478,
+          "sha256": "063cdb9964ceeaf7b928d06d6c62d3329c3a2a2242a422071da8f813b6693693"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 1363,
+          "sha256": "636037b6adbf0094d2089ec9cc98ad0487fb97098adfa86b3dcadf1369f26700"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 8618,
+          "sha256": "2ee2c4404e650c4caf1eb4ea623a7f36c5fd7c1f2c8cd63ddfc8b3357d0a0a29"
+        },
+        {
+          "path": "references/maple-runtime.md",
+          "size": 2301,
+          "sha256": "c974dae10f392edee23b6b147d4e6fea8962049e563c7663050d0fe221458439"
+        },
+        {
+          "path": "references/suite-index.md",
+          "size": 1156,
+          "sha256": "fc8f55db65446d3c9f1aa9dba1e637d05153c492054fdfea78aacc1034f7044f"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/render-deploy",
+      "author": "official",
+      "slug": "render-deploy",
+      "name": "Render 应用部署",
+      "skill": "render-deploy",
+      "scenario": "coding",
+      "description": "分析仓库运行方式、编写 Render Blueprint 或使用已配置 MCP 部署服务，并核对构建与运行结果。",
+      "tags": [
+        "Render",
+        "部署",
+        "后端"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/render-deploy",
+      "size": 105578,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 10776,
+          "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 569,
+          "sha256": "21a54793f300b728fd27b19a657e0832b4b05c85b6d5706b5c56234e37dd1ef7"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 3615,
+          "sha256": "fa4e5a2d62e436bf49bdad3517c1350f4f25171dd16675355c08900101458112"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 18464,
+          "sha256": "f2fd782be753d9617546e0f6602d3525549a6a7a1f818efbf43cc27cc4908e6b"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "size": 480,
+          "sha256": "9d14eae8aad5f2e02112f1003e823df2da2b5b5df626fae4439f44349f59d291"
+        },
+        {
+          "path": "assets/docker.yaml",
+          "size": 1398,
+          "sha256": "3fd98d72fc490df5c2a57ee5ddb3997347d31ea72ac68035f6442e787a19e091"
+        },
+        {
+          "path": "assets/go-api.yaml",
+          "size": 848,
+          "sha256": "fed7f5f2f59dc98cfc505533177d7b35dd3a993e6a93d0a6be1fae59a676af0b"
+        },
+        {
+          "path": "assets/nextjs-postgres.yaml",
+          "size": 870,
+          "sha256": "0c3d482632b88c0e5f3dc620d32b06216b356205b1fd988f69b6fc69ee41d2d3"
+        },
+        {
+          "path": "assets/node-express.yaml",
+          "size": 619,
+          "sha256": "1785a380074f7439e983f0cd50381559fd804a76c56f8d2da7d988a30ac8b519"
+        },
+        {
+          "path": "assets/python-django.yaml",
+          "size": 2538,
+          "sha256": "ce9e540e8cff7171557223044f61a83a058f0012831d07f99750cac70a4e236c"
+        },
+        {
+          "path": "assets/render-small.svg",
+          "size": 553,
+          "sha256": "27cc74f766850724ac4a01bda8fb4a765a997522cdf5b93748e2e0c546193623"
+        },
+        {
+          "path": "assets/render.png",
+          "size": 911,
+          "sha256": "becffed2fbc78e10cf25fb7837299b30bed33764bdd1ba521d7b6bd4e9167693"
+        },
+        {
+          "path": "assets/static-site.yaml",
+          "size": 1352,
+          "sha256": "d0a7df7c7a987049ec3609c28f1fdeef8e2e01f534c64372c6079746df286ac1"
+        },
+        {
+          "path": "references/blueprint-spec.md",
+          "size": 16013,
+          "sha256": "52cdb41c930c22ec5578c2e56cef33ffbba910ef6c72de57965908be7ec54139"
+        },
+        {
+          "path": "references/codebase-analysis.md",
+          "size": 2300,
+          "sha256": "54c4fe84ae50a4b358f7c9048dfcd68f9eddd88ddfbe24c50b4be7949dc9f6a7"
+        },
+        {
+          "path": "references/configuration-guide.md",
+          "size": 11735,
+          "sha256": "f0bdee2c78db76066e797139b1ee1230cf277192e8fbe9c42d277e82bef2ec40"
+        },
+        {
+          "path": "references/deployment-details.md",
+          "size": 5345,
+          "sha256": "fa6aa90a707494fcc9438b65829ef4891b9ed03c1cf69d6323fbd997b1f6782a"
+        },
+        {
+          "path": "references/direct-creation.md",
+          "size": 2786,
+          "sha256": "3b148def3c12061582229599616b680f57972c86a8782e22a765cf261ec80adc"
+        },
+        {
+          "path": "references/error-patterns.md",
+          "size": 833,
+          "sha256": "b5556cdd3ba832e8f33602cf207cd80872df9c89ed17fe92129a56903176675b"
+        },
+        {
+          "path": "references/post-deploy-checks.md",
+          "size": 1025,
+          "sha256": "bd1e3e24abe6c9eb63164ac8ada9b285ceaffbd1722f58bbc1d3d94af4c59911"
+        },
+        {
+          "path": "references/runtimes.md",
+          "size": 9849,
+          "sha256": "285b66f9fbb7b20195be80d3bc91bdfc82944c779debbffad85f08ba338b414f"
+        },
+        {
+          "path": "references/service-types.md",
+          "size": 11338,
+          "sha256": "459590bed5b5600f155f8a9d39c7ca3a32e307270e58d636b30e7b25e6ca4e64"
+        },
+        {
+          "path": "references/troubleshooting-basics.md",
+          "size": 1361,
+          "sha256": "f999b13fc56ff62ccf6eec593d0e4cee94e52dec27a815e40d68532bf558a4ca"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/requirements-to-tasks",
+      "author": "official",
+      "slug": "requirements-to-tasks",
+      "name": "需求拆解与验收标准",
+      "skill": "requirements-to-tasks",
+      "scenario": "productivity",
+      "description": "把明确的产品或工程需求拆成有依赖、范围和验收条件的任务，识别影响实现的关键缺口。",
+      "tags": [
+        "需求",
+        "任务拆解",
+        "验收"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/requirements-to-tasks",
+      "size": 8488,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 7049,
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1439,
+          "sha256": "8fd27a12a83bee9eaba185e9eb203dc8acca07a98e78f28fb943bf3b9e443542"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/security-best-practices",
+      "author": "official",
+      "slug": "security-best-practices",
+      "name": "应用安全代码评审",
+      "skill": "security-best-practices",
+      "scenario": "coding",
+      "description": "按用户指定范围评审 Python、JavaScript、TypeScript 或 Go 应用的安全实现，给出文件位置、影响与可验证修复。",
+      "tags": [
+        "安全",
+        "Python",
+        "TypeScript"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/security-best-practices",
+      "size": 415986,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 10776,
+          "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 579,
+          "sha256": "4e2dbbcb141a2c98605bcf8b625266458c33b9cf8cf3c7a390ad32ead5469fed"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 2945,
+          "sha256": "d8badd828ba36300d20963a37993e35979613603282726ed0b5f5b7ae5680035"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 9325,
+          "sha256": "2c88dd6c4ffd91e3a91e6d0506416085b08383a148d66dc79cad70ca0ed66c80"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "size": 237,
+          "sha256": "6e9c6f2edce448eb2b589f81ad6e3f722665021785513bcbfd0bf7b86b529171"
+        },
+        {
+          "path": "references/golang-general-backend-security.md",
+          "size": 38659,
+          "sha256": "a73c47c34497b120672d48411fe51dc90d426a571801a0b3f649e2ce4ec658b4"
+        },
+        {
+          "path": "references/javascript-express-web-server-security.md",
+          "size": 49357,
+          "sha256": "427835cbb5be7ba96172ea6ca9af80ddd4419c833e9ebf870996740c80d8406c"
+        },
+        {
+          "path": "references/javascript-general-web-frontend-security.md",
+          "size": 38638,
+          "sha256": "3a7bc7b3f6e7ff043db9dbaa8933894d7a19d987d0607e4ddae5d70184a63d63"
+        },
+        {
+          "path": "references/javascript-jquery-web-frontend-security.md",
+          "size": 33581,
+          "sha256": "bcbad2fa6c2a02709e47e889e70102c76886bf36bc798624d27db570eccf40da"
+        },
+        {
+          "path": "references/javascript-typescript-nextjs-web-server-security.md",
+          "size": 43423,
+          "sha256": "71c773f7a97ce60c853adfa100b3d88b3b7bc4c6b8acaef1432ffabd923ee182"
+        },
+        {
+          "path": "references/javascript-typescript-react-web-frontend-security.md",
+          "size": 41686,
+          "sha256": "d3030c0f24bddb56b9bbb91bbec1ee49eb7778bce4d3e0297b2641b2fc6b0d9c"
+        },
+        {
+          "path": "references/javascript-typescript-vue-web-frontend-security.md",
+          "size": 31445,
+          "sha256": "77c6a747f9f17e3df03aad0fcb20d99ac7898001b81aef8b80908e45ac14a688"
+        },
+        {
+          "path": "references/python-django-web-server-security.md",
+          "size": 38661,
+          "sha256": "4fb69b5d45f10e588d1a8c35cdc5f59e18910f6b46a93e2d342d90f286f8dfd2"
+        },
+        {
+          "path": "references/python-fastapi-web-server-security.md",
+          "size": 44926,
+          "sha256": "7383c7f4fc271190b05e562ada7e825982a2c76b6c79a9f95a1da7687b65a616"
+        },
+        {
+          "path": "references/python-flask-web-server-security.md",
+          "size": 31748,
+          "sha256": "9606d69190c04c167fdeac57e61297547a57b0542fd89dede36f355970446929"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/security-ownership-map",
+      "author": "official",
+      "slug": "security-ownership-map",
+      "name": "代码所有权与维护集中度",
+      "skill": "security-ownership-map",
+      "scenario": "coding",
+      "description": "根据 Git 历史计算敏感代码维护者、共同变更和维护集中度，输出可查询的 CSV、JSON 与图数据。",
+      "tags": [
+        "Git",
+        "维护者",
+        "代码所有权"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/security-ownership-map",
+      "size": 101798,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 10776,
+          "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 578,
+          "sha256": "fdb61bf510d140b5264f5f404fc48f46177a01c3fddf6cd3c4f9937ee993ede4"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 2131,
+          "sha256": "3948fb5bc4d9bc580acbfb888f9b82fce6d0f27e7066463a8f722c6f817f72f8"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 9299,
+          "sha256": "06f812638cd0747248404776b18978a76c3056df7fa711f190a4cc029e1b3413"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "size": 253,
+          "sha256": "40877a3cdb1753aa187fc85a83bc138a866a1edb74165e009c885cfb6a16e433"
+        },
+        {
+          "path": "references/neo4j-import.md",
+          "size": 2428,
+          "sha256": "176d0ef2ed3588530ed65ccda7cb30ae322e4cbec5c374dba5d1685e2bb9dd02"
+        },
+        {
+          "path": "scripts/build_ownership_map.py",
+          "size": 34330,
+          "sha256": "c0454c47c7eb001b6e247cd7e473df1b28a3a148a2dca6b2fe88a74a7602cc9b"
+        },
+        {
+          "path": "scripts/community_maintainers.py",
+          "size": 18122,
+          "sha256": "95adec5458cc85b41d0ae7965b0a17e4e8eaa6aaab274459324580d9a91cc3cc"
+        },
+        {
+          "path": "scripts/query_ownership.py",
+          "size": 17991,
+          "sha256": "0f8d1a1ac3ef807a9b66939a8cdfd02564f4cda018489a3664d37f8c3a7b1b93"
+        },
+        {
+          "path": "scripts/run_ownership_map.py",
+          "size": 5890,
+          "sha256": "362b547d6133659eb5c4fe889b8b930bea790f31e412f3198671baae09eec692"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/security-threat-model",
+      "author": "official",
+      "slug": "security-threat-model",
+      "name": "仓库威胁建模",
+      "skill": "security-threat-model",
+      "scenario": "coding",
+      "description": "基于仓库证据梳理资产、信任边界、入口与滥用路径，按可复现影响排序缓解措施。",
+      "tags": [
+        "安全",
+        "架构",
+        "威胁建模"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/security-threat-model",
+      "size": 33721,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 10776,
+          "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 577,
+          "sha256": "3c91da92b6cb72aa2e510f3ffedf1ca51976c7bded3cf91eb915dde45a40c21e"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 1596,
+          "sha256": "bb927424507db3ab572a1d2a7d030e617630ce1c3b96ef92e6484d114e49afa9"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 6196,
+          "sha256": "59ef541e0bca1094b356979c52c5d976c1baf062238a4399a3c01700b9f3d277"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "size": 254,
+          "sha256": "3319b59736312abceca614e341c0e59cae47263e3b58a22b2b5ddf1e5fc8c227"
+        },
+        {
+          "path": "references/prompt-template.md",
+          "size": 12642,
+          "sha256": "81a59aa3fb3ac3a739d6a26ab38e4015965f215581ee54becef21a2b121ec29b"
+        },
+        {
+          "path": "references/security-controls-and-assets.md",
+          "size": 1680,
+          "sha256": "d536cfa9acad2523dc39134bcf33b9566c29dd9a57b407cbc9901637230c6b98"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/sentry",
+      "author": "official",
+      "slug": "sentry",
+      "name": "Sentry 错误事件分析",
+      "skill": "sentry",
+      "scenario": "coding",
+      "description": "通过随包只读 API 脚本查看 Sentry Issue、事件和近期错误，关联堆栈与版本，输出真实诊断依据。",
+      "tags": [
+        "Sentry",
+        "错误",
+        "监控"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/sentry",
+      "size": 20312,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 10776,
+          "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 562,
+          "sha256": "a6e4c9cecaa9ad2b5bb5c6555198d372bd1bcbc24d4deea4d691a4cc44446ed2"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 1324,
+          "sha256": "990f440a865cfa3897214aeceeadbe4b5a55a5ba37cbb7bdcec1db95678b4bc9"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 4675,
+          "sha256": "8473ab7e5c3bfa30cfbf8f7e8a9dfb117084f8a762164a535c56b85f159bfcc3"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "size": 316,
+          "sha256": "c7ed57441b9a1e3f4caa19da4d90d432a65cd398c4f361b47dbf9408be0e065f"
+        },
+        {
+          "path": "assets/sentry-small.svg",
+          "size": 661,
+          "sha256": "f1de8efc906c03b583b4d74560b003175c8a3d9ea5950d891ce3142fec11ca99"
+        },
+        {
+          "path": "assets/sentry.png",
+          "size": 1998,
+          "sha256": "b61e0534635a275cf56f7dad26ac7cc36504b7bd9a60c95791d6e72634129fb1"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/slack-gif-creator",
+      "author": "official",
+      "slug": "slack-gif-creator",
+      "name": "聊天动图制作",
+      "skill": "slack-gif-creator",
+      "scenario": "other",
+      "description": "制作适合聊天发送的 GIF，检查尺寸、帧率、文件大小和循环效果，提供压缩与绘制辅助脚本。",
+      "tags": [
+        "GIF",
+        "动画",
+        "图片"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/slack-gif-creator",
+      "size": 92849,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 11345,
+          "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 568,
+          "sha256": "a90f05d6d4cae6a90662cc2223f9563d9e65534aeff7ded8d532df67c0fd7da6"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 1660,
+          "sha256": "3c6c17f521f97a2db191b7414d62a3e28654d69462d7c5fdaf2a5f2b4e6ee232"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 8603,
+          "sha256": "d1542b953a23fc4377f575876bca9a8ea654014535468d07e5e4a843dd5932ee"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "size": 46162,
+          "sha256": "a8ff7a84dee9dfb42ab448de281784387ceafdf63881b7c070ee2de7f6ed865c"
+        },
+        {
+          "path": "core/easing.py",
+          "size": 6265,
+          "sha256": "60bc943449802541f0f0881a874faa7ef408aaaf0b758fde756664ada7740452"
+        },
+        {
+          "path": "core/frame_composer.py",
+          "size": 4548,
+          "sha256": "a127ea8f2a58893ea10a5c7b5cab4e2010af6515adc538676eb0cc14f5a03985"
+        },
+        {
+          "path": "core/gif_builder.py",
+          "size": 9847,
+          "sha256": "b6f50d738c491ee0438a2e86e897f71cdab9792494ba4605f140befb0bddbf89"
+        },
+        {
+          "path": "core/validators.py",
+          "size": 3785,
+          "sha256": "56bd19e3aae05f8387d78ec8185d6098b3dc909d1fa041211753da37212528a3"
+        },
+        {
+          "path": "requirements.txt",
+          "size": 66,
+          "sha256": "edc7108a0c6b56183566c71ee96830f6dc791e3b41952112d9cb56b33a6bd757"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/slide-outline",
+      "author": "official",
+      "slug": "slide-outline",
+      "name": "演示文稿叙事与页级大纲",
+      "skill": "slide-outline",
+      "scenario": "productivity",
+      "description": "把材料转成有证据的演示逻辑，规划每页目标、图表、讲稿和时间，适用于制作幻灯片之前的内容设计。",
+      "tags": [
+        "PPT",
+        "演示",
+        "叙事"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/slide-outline",
+      "size": 8528,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 7049,
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1479,
+          "sha256": "6b931b82c4f37bf0b2b81b3db15a3f0366f437f2a20f9745d3d36e6127293623"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/source-fact-check",
+      "author": "official",
+      "slug": "source-fact-check",
+      "name": "引用与事实逐项核对",
+      "skill": "source-fact-check",
+      "scenario": "study",
+      "description": "将文章或报告里的可验证主张拆成证据表，检查原始来源、日期、适用范围与引用准确性。",
+      "tags": [
+        "事实核查",
+        "引用",
+        "研究"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/source-fact-check",
+      "size": 8564,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 7049,
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1515,
+          "sha256": "284f373f9c75cff119585b5f7ef9f3127e89396f4e912e92467588c795cd4a49"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/spaced-repetition",
+      "author": "official",
+      "slug": "spaced-repetition",
+      "name": "知识卡片与复习材料",
+      "skill": "spaced-repetition",
+      "scenario": "study",
+      "description": "把课程或笔记拆成可核对的问答卡片，避免模糊问题和一张卡塞多个知识点，并导出 UTF-8 TSV。",
+      "tags": [
+        "记忆卡",
+        "Anki",
+        "学习"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/spaced-repetition",
+      "size": 10315,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 7049,
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1511,
+          "sha256": "e9b95330ed9b731e607729cc211fccd555ec0aeef1012c9237c0a5061166efe1"
+        },
+        {
+          "path": "scripts/cards_to_tsv.py",
+          "size": 1755,
+          "sha256": "5c3820a28e8cb8096d32e37f00a73e05dc8de5b148ebaf60f4b0fc816f46bb7d"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/speech",
+      "author": "official",
+      "slug": "speech",
+      "name": "文本转语音",
+      "skill": "speech",
+      "scenario": "productivity",
+      "description": "将文本生成语音或批量配音，使用随包脚本控制音色、分段、格式与输出位置。",
+      "tags": [
+        "TTS",
+        "语音",
+        "音频"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/speech",
+      "size": 53171,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 10776,
+          "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 562,
+          "sha256": "5a7e11965a1a1379da9487bd2572bc9bec2abce98b98510d2861132084fcd439"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 3072,
+          "sha256": "8f245d7f8f29e1d951abf5baab7372502daa2223892d5d296bd0fec66c685e0c"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 8004,
+          "sha256": "63ba59d1ce328d36511fdd9f62abaf6d0135ac6ed88c5aacbebd441fa9b758da"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "size": 299,
+          "sha256": "1a152d9e7e66b86100db33b8e6ff3327955bf107bb9e77044a1ad6dfb10d6e18"
+        },
+        {
+          "path": "assets/speech-small.svg",
+          "size": 742,
+          "sha256": "b879fe9fc476f183e1c9bfd0e2883b8b2c28c708ca3d90f409bed051fe6a173e"
+        },
+        {
+          "path": "assets/speech.png",
+          "size": 1234,
+          "sha256": "b5abb383bba63a309f73a4da1060b50b6c92b1b5f974f44b8f609b3da10112f9"
+        },
+        {
+          "path": "references/accessibility.md",
+          "size": 696,
+          "sha256": "34cd91bc6a3ef65c8da8997e312d163babcdfc3241f9e359418b3f5a76f15b76"
+        },
+        {
+          "path": "references/audio-api.md",
+          "size": 902,
+          "sha256": "dba58cfc0d5e125cf1ac13875193950233aa948639b268ed7799ca17bca66bfe"
+        },
+        {
+          "path": "references/cli.md",
+          "size": 3276,
+          "sha256": "ed7c5e80ae6e3efdc1d3f7a4c5031ad3df438901651238b976090de2beb7b780"
+        },
+        {
+          "path": "references/codex-network.md",
+          "size": 1148,
+          "sha256": "c956a51d3e67246cfb43982aa8c82065350fcce4ef7b94bd89e599c575c94d9c"
+        },
+        {
+          "path": "references/ivr.md",
+          "size": 708,
+          "sha256": "2aaf225b7cea9277fe5413eb0360a845de035c00ea0d6f30348b5ce7138803fc"
+        },
+        {
+          "path": "references/narration.md",
+          "size": 671,
+          "sha256": "3e68829fe4a5a47c3d37cbe9a1ed95ff3cedf1b303ff02a10501e56ad5e7c74a"
+        },
+        {
+          "path": "references/prompting.md",
+          "size": 1553,
+          "sha256": "2adcb001813be04e56918eb0d34d9a45f9326aa0fb240526ae74a926522b6554"
+        },
+        {
+          "path": "references/sample-prompts.md",
+          "size": 991,
+          "sha256": "c14e1b1c526f2fe555ab2dc86c0e8aead33d38238d2bfcfbf9de0c18d28bde03"
+        },
+        {
+          "path": "references/voice-directions.md",
+          "size": 2155,
+          "sha256": "5da0a4c59bdadb47d1795f51a9708b515fbf2901f0ca808cc5c66d83a336986d"
+        },
+        {
+          "path": "references/voiceover.md",
+          "size": 790,
+          "sha256": "a4bb96c31c8be6a62d35a103f9d7fc700b8004df2efd10595d00b63f0c096486"
+        },
+        {
+          "path": "scripts/text_to_speech.py",
+          "size": 15592,
+          "sha256": "0000014efdf1194512c017ffa0d0574ae65881f6a1340b7ed822053b6e3d3c44"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/spreadsheet-audit",
+      "author": "official",
+      "slug": "spreadsheet-audit",
+      "name": "表格公式与外链审计",
+      "skill": "spreadsheet-audit",
+      "scenario": "productivity",
+      "description": "检查 XLSX 的公式缓存、错误单元格、隐藏工作表和外部链接，形成可复查的问题清单。",
+      "tags": [
+        "Excel",
+        "公式",
+        "数据核对"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/spreadsheet-audit",
+      "size": 11086,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 7049,
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1557,
+          "sha256": "23a14f592ef058dcbc16001859c125a1f9feba0863ea0f0679893f424a062fd6"
+        },
+        {
+          "path": "scripts/audit_xlsx.py",
+          "size": 2480,
+          "sha256": "a9481f69c2d8bde0b10fe6dfd209b43d97a1ea0b91818d30b77fb84bff0f117d"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/sql-migration-review",
+      "author": "official",
+      "slug": "sql-migration-review",
+      "name": "数据库迁移评审",
+      "skill": "sql-migration-review",
+      "scenario": "coding",
+      "description": "检查数据库迁移的锁、约束、默认值、数据回填与回滚条件，在一致副本上验证前后兼容。",
+      "tags": [
+        "SQL",
+        "迁移",
+        "数据库"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/sql-migration-review",
+      "size": 8572,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 7049,
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1523,
+          "sha256": "f5f6d2c7648ed9fcf4a160226544dfb14ef2d77be39ca2fb9f2b9187d05f978a"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/sqlite-analysis",
+      "author": "official",
+      "slug": "sqlite-analysis",
+      "name": "SQLite 只读分析",
+      "skill": "sqlite-analysis",
+      "scenario": "productivity",
+      "description": "只读检查 SQLite 表结构、索引与视图，再用有界查询回答数据问题，适用于本地数据库分析而非迁移执行。",
+      "tags": [
+        "SQLite",
+        "SQL",
+        "数据分析"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/sqlite-analysis",
+      "size": 9790,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 7049,
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1538,
+          "sha256": "b9ce346cee85cb98601e3982a1ad8bcefa05f4f1cd9f30d401de1bc39b9e827f"
+        },
+        {
+          "path": "scripts/inspect_sqlite.py",
+          "size": 1203,
+          "sha256": "32c3d5436b4ec7c34a0e6471187050f51b7037cf7956250f7aeb9097c13a2988"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/superpowers",
+      "author": "official",
+      "slug": "superpowers",
+      "name": "Superpowers · 工作流入口",
+      "skill": "superpowers",
+      "scenario": "coding",
+      "description": "Superpowers：按任务选择 Superpowers 的需求澄清、计划、实现、调试和评审流程；用户指定使用这套工程工作流时引用。",
+      "tags": [
+        "Superpowers",
+        "工程工作流",
+        "编程"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/superpowers",
+      "size": 30395,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1070,
+          "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 469,
+          "sha256": "93cbd3a126432893f3cb8679de8660dbfc59132afb4eb1c980c7b6ff09843d15"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 2420,
+          "sha256": "42f1e792d6586e4afa235c26e7f7b8ea23a1d223e7fb90e76d87c1082e7ef474"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 3912,
+          "sha256": "a9e11e92bd6797763afae0e06d2ad3bdeaf3ab1e8f6e57c88d50351f44f6c204"
+        },
+        {
+          "path": "references/antigravity-tools.md",
+          "size": 1495,
+          "sha256": "4880f6de3da4e32f9659ebe7a72b9e0ebfff04e028c2ed96173f86d0387a04c0"
+        },
+        {
+          "path": "references/claude-code-tools.md",
+          "size": 1487,
+          "sha256": "3be61622975a6cd006ef128fb1b12006793ed7f1583bf994211f460a56cb5f45"
+        },
+        {
+          "path": "references/codex-tools.md",
+          "size": 5065,
+          "sha256": "43985d1b0920c09da26abceba33497721ba588949924d5f8a3ef658463e299a3"
+        },
+        {
+          "path": "references/gemini-tools.md",
+          "size": 4502,
+          "sha256": "0ed9ab902ba59ada06cac84d77e0c569e0f745a3496b590c72ee970c1d19cfba"
+        },
+        {
+          "path": "references/hermes-tools.md",
+          "size": 1950,
+          "sha256": "4291e5abc727c19e3307a94d44895346b13548cce42f711ff9b05c6407fe5417"
+        },
+        {
+          "path": "references/maple-runtime.md",
+          "size": 2301,
+          "sha256": "c974dae10f392edee23b6b147d4e6fea8962049e563c7663050d0fe221458439"
+        },
+        {
+          "path": "references/muse-tools.md",
+          "size": 1910,
+          "sha256": "388630c08b649d79b1e16c49ba6a9a9f7716a55f8f5672be03c043d51c358916"
+        },
+        {
+          "path": "references/pi-tools.md",
+          "size": 1242,
+          "sha256": "703dbc83d23ecab9c6f388460c38abc482e9dee2fe6772a8c7a255152ad3a4d5"
+        },
+        {
+          "path": "references/suite-index.md",
+          "size": 2572,
+          "sha256": "10dadd5e9c14dbe3ac7da67c6a96352818b44ab29c4d4ef55e9a25c02289460f"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/superpowers-brainstorming",
+      "author": "official",
+      "slug": "superpowers-brainstorming",
+      "name": "Superpowers · 需求澄清与方案设计",
+      "skill": "superpowers-brainstorming",
+      "scenario": "coding",
+      "description": "Superpowers：在实现前澄清目标、约束与取舍，形成可评审设计；适用于用户要求用 Superpowers 讨论新功能或方案。",
+      "tags": [
+        "Superpowers",
+        "工程工作流",
+        "编程"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/superpowers-brainstorming",
+      "size": 94335,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1070,
+          "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 465,
+          "sha256": "a9858b79a533f8067ca00525949dddcf9a9dc00ab1b3adff07af06c7a8adb032"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 1972,
+          "sha256": "00e1303c9ad47a0546040df49124ca59480231f49c92e3f2d09ab3b67a7819a1"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 18401,
+          "sha256": "4a5c04dad45459f021455adc12054943f5b80a4fa73f38ed2132f4a317fcd677"
+        },
+        {
+          "path": "builder-check-prompt.md",
+          "size": 881,
+          "sha256": "36d51a4723d6f0a3ce5811a0ea3b3a8424f07533947e1355f5d8cb8cce40c55e"
+        },
+        {
+          "path": "references/maple-runtime.md",
+          "size": 2301,
+          "sha256": "c974dae10f392edee23b6b147d4e6fea8962049e563c7663050d0fe221458439"
+        },
+        {
+          "path": "references/suite-index.md",
+          "size": 2572,
+          "sha256": "10dadd5e9c14dbe3ac7da67c6a96352818b44ab29c4d4ef55e9a25c02289460f"
+        },
+        {
+          "path": "scripts/frame-template.html",
+          "size": 8379,
+          "sha256": "82b828d8cb1551238550355eff264e065482272961457e226598b25f9fb9cf0a"
+        },
+        {
+          "path": "scripts/helper.js",
+          "size": 7020,
+          "sha256": "e295414bfd3e8c96fa8b805bdff987d07df32499506bc371b91b67b89b89d7c3"
+        },
+        {
+          "path": "scripts/server.cjs",
+          "size": 25699,
+          "sha256": "763abf96510e0b892a1141397b31aa82ef900cf87ed34dde94bc8782baf4a7ca"
+        },
+        {
+          "path": "scripts/start-server.sh",
+          "size": 8124,
+          "sha256": "e017fb924d456497e1ebc903dd59e8f06dfaef922b436e5bd02f9c128b7a5048"
+        },
+        {
+          "path": "scripts/stop-server.sh",
+          "size": 3263,
+          "sha256": "0b5ccbbd57f62d3ed88993f7940b5ee0e5c0fc9b21c550c623da4f6292e47daf"
+        },
+        {
+          "path": "visual-companion.md",
+          "size": 14188,
+          "sha256": "508018aaf70a317f74b3c74e6c8f8f32aecf8f05765826fd909a26a1b3cd3cc9"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/superpowers-debugging",
+      "author": "official",
+      "slug": "superpowers-debugging",
+      "name": "Superpowers · 系统化调试",
+      "skill": "superpowers-debugging",
+      "scenario": "coding",
+      "description": "Superpowers：先收集证据和追踪数据流，再验证根因并实施最小修复，适用于测试失败和运行异常。",
+      "tags": [
+        "Superpowers",
+        "工程工作流",
+        "编程"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/superpowers-debugging",
+      "size": 37999,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1070,
+          "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 472,
+          "sha256": "757b309916cf966eb966a5ba9e97daab1c0201544b0b8ef5e67ba56b7a3c4d73"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 1599,
+          "sha256": "8fb3111e04850d3e541e3d62faf8b750f2edc393b19e042b3c2aee3a1cb329df"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 10274,
+          "sha256": "9bc74ac8efe445aa37348ceb3749fede32cefde9d5607ba9c8e2fb299822bf22"
+        },
+        {
+          "path": "condition-based-waiting-example.ts",
+          "size": 5054,
+          "sha256": "40ae5ebe497fdf310200e43fe986552546d0a22837c0d39e855db1cfd33eb88e"
+        },
+        {
+          "path": "condition-based-waiting.md",
+          "size": 3522,
+          "sha256": "e8318032f57e4c93727f426a4a54c7ece688b5e5303061f8bf987d0c926918bd"
+        },
+        {
+          "path": "defense-in-depth.md",
+          "size": 3828,
+          "sha256": "09859b8ddde6fc68802c82565308403f9e19dbd8014c9760be6160dcf25f6f41"
+        },
+        {
+          "path": "find-polluter.sh",
+          "size": 1986,
+          "sha256": "dd7b8f13c4cc2a24b33ff87b18da9248f3e1c80a085c3316224f69ff0fa5c43c"
+        },
+        {
+          "path": "references/maple-runtime.md",
+          "size": 2301,
+          "sha256": "c974dae10f392edee23b6b147d4e6fea8962049e563c7663050d0fe221458439"
+        },
+        {
+          "path": "references/suite-index.md",
+          "size": 2572,
+          "sha256": "10dadd5e9c14dbe3ac7da67c6a96352818b44ab29c4d4ef55e9a25c02289460f"
+        },
+        {
+          "path": "root-cause-tracing.md",
+          "size": 5321,
+          "sha256": "75b933b6a8c40bdb2031b10f21654395b56ec6ab6bc7b018c18d3fe57aeb7fb8"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/superpowers-executing-plans",
+      "author": "official",
+      "slug": "superpowers-executing-plans",
+      "name": "Superpowers · 逐项执行计划",
+      "skill": "superpowers-executing-plans",
+      "scenario": "coding",
+      "description": "Superpowers：在当前会话逐项执行既定计划，维护进度与证据，并在完成后做整分支核验。",
+      "tags": [
+        "Superpowers",
+        "工程工作流",
+        "编程"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/superpowers-executing-plans",
+      "size": 65050,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1070,
+          "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 467,
+          "sha256": "9c941d5d942355a4c036d2381a4099b7a8a6b402c357398b9b4472f3ddb98dd4"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 3355,
+          "sha256": "fc748211cd2a0f1399136ff76a5d8c6c26186a24dab12573a6783a6c7b068521"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 20454,
+          "sha256": "95dde437b9ae82ea5acf875024ab5f27c1f39737bb1b1406df3b3944ce6e26f4"
+        },
+        {
+          "path": "references/maple-runtime.md",
+          "size": 2301,
+          "sha256": "c974dae10f392edee23b6b147d4e6fea8962049e563c7663050d0fe221458439"
+        },
+        {
+          "path": "references/related/skills/requesting-code-review/code-reviewer.md",
+          "size": 6449,
+          "sha256": "82e370be6b3447523816286195571e4216ba56ba1ad6ad0e87862294c4c78dcb"
+        },
+        {
+          "path": "references/suite-index.md",
+          "size": 2572,
+          "sha256": "10dadd5e9c14dbe3ac7da67c6a96352818b44ab29c4d4ef55e9a25c02289460f"
+        },
+        {
+          "path": "scripts/superpowers/review-package",
+          "size": 2620,
+          "sha256": "de0843ce7daa96ef261240557771a86c39a9356d42f1548939c50c6fbc29cbae"
+        },
+        {
+          "path": "scripts/superpowers/sdd-repo",
+          "size": 2356,
+          "sha256": "6f8256a776968d394bae679572e41ce572fd45c72074b98f9a8eb8b4f160e06f"
+        },
+        {
+          "path": "scripts/superpowers/sdd-workspace",
+          "size": 8634,
+          "sha256": "3cfcc391e7239daa7818c234f524ef076b8a588a9805cb297d52ae4f5fb3b8d6"
+        },
+        {
+          "path": "scripts/superpowers/task-brief",
+          "size": 11198,
+          "sha256": "bb37c1394cbe6509b0cdcacc775fe1cb7e854405892f36c4be1b17025094961b"
+        },
+        {
+          "path": "scripts/task-done",
+          "size": 2222,
+          "sha256": "0b25f331d6e49af337ebec5602cf7eed03f7aa557fb111c044fd05025cfe9e33"
+        },
+        {
+          "path": "scripts/task-start",
+          "size": 1352,
+          "sha256": "285c5126779fb5c30456ab3c1808999c7707cb0c8c31bd012bf634b8641937b5"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/superpowers-finish-branch",
+      "author": "official",
+      "slug": "superpowers-finish-branch",
+      "name": "Superpowers · 开发分支收尾",
+      "skill": "superpowers-finish-branch",
+      "scenario": "coding",
+      "description": "Superpowers：在测试与验收通过后整理分支，依据用户选择处理合并、PR 或保留工作区。",
+      "tags": [
+        "Superpowers",
+        "工程工作流",
+        "编程"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/superpowers-finish-branch",
+      "size": 19490,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1070,
+          "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 482,
+          "sha256": "96800df98353e9a17e165023f38bc9a520bd50dc138d0c51a9f17a5c6b478280"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 943,
+          "sha256": "a2000e2df59cf6f7ef3513290a163696b01bc1afe4e18712bb8c986a277255f4"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 12122,
+          "sha256": "609770017216ea2eb6d021fe39bedb4722444a8239736d662e474f8b97ad2129"
+        },
+        {
+          "path": "references/maple-runtime.md",
+          "size": 2301,
+          "sha256": "c974dae10f392edee23b6b147d4e6fea8962049e563c7663050d0fe221458439"
+        },
+        {
+          "path": "references/suite-index.md",
+          "size": 2572,
+          "sha256": "10dadd5e9c14dbe3ac7da67c6a96352818b44ab29c4d4ef55e9a25c02289460f"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/superpowers-parallel-agents",
+      "author": "official",
+      "slug": "superpowers-parallel-agents",
+      "name": "Superpowers · 独立任务并行调度",
+      "skill": "superpowers-parallel-agents",
+      "scenario": "coding",
+      "description": "Superpowers：将互不依赖的问题拆给独立子代理，明确写入边界、上下文和验收，最后整合结果。",
+      "tags": [
+        "Superpowers",
+        "工程工作流",
+        "编程"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/superpowers-parallel-agents",
+      "size": 14206,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1070,
+          "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 479,
+          "sha256": "55937c301d2f451adade0a13351075aced51fa94c846ca14d3cf42d0441b4823"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 942,
+          "sha256": "27c9c07f1f074def880053991a483333eed3ac72a29d8fcc35596c4c289807eb"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 6842,
+          "sha256": "02ca6d41a3af8317591c45df8723b4de3940a8cf5cd2760d26fef3ea5ab85d66"
+        },
+        {
+          "path": "references/maple-runtime.md",
+          "size": 2301,
+          "sha256": "c974dae10f392edee23b6b147d4e6fea8962049e563c7663050d0fe221458439"
+        },
+        {
+          "path": "references/suite-index.md",
+          "size": 2572,
+          "sha256": "10dadd5e9c14dbe3ac7da67c6a96352818b44ab29c4d4ef55e9a25c02289460f"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/superpowers-receive-review",
+      "author": "official",
+      "slug": "superpowers-receive-review",
+      "name": "Superpowers · 处理评审反馈",
+      "skill": "superpowers-receive-review",
+      "scenario": "coding",
+      "description": "Superpowers：逐项核实评审建议，区分有效问题、误报和设计决策，以代码证据决定修改。",
+      "tags": [
+        "Superpowers",
+        "工程工作流",
+        "编程"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/superpowers-receive-review",
+      "size": 14303,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1070,
+          "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 473,
+          "sha256": "4191f94c98b4475d6b90a13976cae01aea2a02260b0863aea34bf90fc382f641"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 1058,
+          "sha256": "c463ac9ffd202ec7da9269a909c840a7a5501a3b054645cb44e6939ac6976654"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 6829,
+          "sha256": "d062e4126af1f382d0a5e463e4a57c1f1b4e4c0b2f8f0279fcfaea076f1558c2"
+        },
+        {
+          "path": "references/maple-runtime.md",
+          "size": 2301,
+          "sha256": "c974dae10f392edee23b6b147d4e6fea8962049e563c7663050d0fe221458439"
+        },
+        {
+          "path": "references/suite-index.md",
+          "size": 2572,
+          "sha256": "10dadd5e9c14dbe3ac7da67c6a96352818b44ab29c4d4ef55e9a25c02289460f"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/superpowers-request-review",
+      "author": "official",
+      "slug": "superpowers-request-review",
+      "name": "Superpowers · 发起代码评审",
+      "skill": "superpowers-request-review",
+      "scenario": "coding",
+      "description": "Superpowers：使用随包评审模板检查需求符合性和代码质量，将评审范围绑定到真实提交差异。",
+      "tags": [
+        "Superpowers",
+        "工程工作流",
+        "编程"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/superpowers-request-review",
+      "size": 17204,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1070,
+          "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 474,
+          "sha256": "d1fedbfd27b860e62471d950175818caca6b3109a28ec2dda7e6c745ab4c89f8"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 1063,
+          "sha256": "2b996c3d763e5b0601f7af0faa3a717f7e192d41eb6e5e6ffca69f6308888f23"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 3275,
+          "sha256": "7fd4492e50c094c3eced3d196c3b906effc10936143259e9845515b2152121e8"
+        },
+        {
+          "path": "code-reviewer.md",
+          "size": 6449,
+          "sha256": "82e370be6b3447523816286195571e4216ba56ba1ad6ad0e87862294c4c78dcb"
+        },
+        {
+          "path": "references/maple-runtime.md",
+          "size": 2301,
+          "sha256": "c974dae10f392edee23b6b147d4e6fea8962049e563c7663050d0fe221458439"
+        },
+        {
+          "path": "references/suite-index.md",
+          "size": 2572,
+          "sha256": "10dadd5e9c14dbe3ac7da67c6a96352818b44ab29c4d4ef55e9a25c02289460f"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/superpowers-session-diagnostics",
+      "author": "official",
+      "slug": "superpowers-session-diagnostics",
+      "name": "Superpowers · 工作流会话复盘",
+      "skill": "superpowers-session-diagnostics",
+      "scenario": "coding",
+      "description": "Superpowers：在用户要求时分析指定会话导出与工程过程，定位重复工作、计划偏离、证据缺口和时间开销。",
+      "tags": [
+        "Superpowers",
+        "工程工作流",
+        "编程"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/superpowers-session-diagnostics",
+      "size": 57844,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1070,
+          "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 474,
+          "sha256": "5ca716bbaf4c59863ac321136f0dc5f1015ff46702e86bfbce55573e721fbc4c"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 3834,
+          "sha256": "0127d5872b9290ed243e551ef018765861a0addb8821a04f94341e5136c61182"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 7470,
+          "sha256": "fdc9c5e9a8d255fe75abc12b8fd7b479700892c79333c598de479a5dde8c66ef"
+        },
+        {
+          "path": "prompts/analyst-common.md",
+          "size": 2032,
+          "sha256": "ea5f9019161fc53b4aa13678e708d871d67371f0cd0dedc0410cadf7501c981f"
+        },
+        {
+          "path": "prompts/cost-and-time.md",
+          "size": 1640,
+          "sha256": "fe97a66d4db3b436816ef82694bda413b522b3a862dd41978da01e358fffecc4"
+        },
+        {
+          "path": "prompts/plan-adherence.md",
+          "size": 1637,
+          "sha256": "1dcbab82033598a2e9c9ee42e950d4b1822d2c871c02cef9e102cdd5cbbda113"
+        },
+        {
+          "path": "prompts/quality-evidence.md",
+          "size": 1476,
+          "sha256": "749d11cf678f379ed77a29274cad456634e0284aa523639a1a214a9f2b986eb1"
+        },
+        {
+          "path": "prompts/repeated-work.md",
+          "size": 1469,
+          "sha256": "895027f2dfa4b1b8bcdb7ac9aec8d45a80bff212fad6ec6cad5ab38fa68322f5"
+        },
+        {
+          "path": "prompts/request-conflicts.md",
+          "size": 1011,
+          "sha256": "e800e38d8b7752c212c76c5c3ed75cd78b749684263ea0c313586f26af6f4b5c"
+        },
+        {
+          "path": "prompts/scrub-audit.md",
+          "size": 1602,
+          "sha256": "ad8a8d26d3b3140a97147bc5533a057679dcefd0f430a699bdcf1bd80da553e4"
+        },
+        {
+          "path": "prompts/scrub.md",
+          "size": 1684,
+          "sha256": "8d5d10ca00740d4694dfd525a674c087620bbabc305f932ab470b50f9ebaef94"
+        },
+        {
+          "path": "prompts/similar-session.md",
+          "size": 2070,
+          "sha256": "96b144a84af96bb154c052133aa40c8827450aef182a3f8420a826f11308d205"
+        },
+        {
+          "path": "prompts/skill-timeline.md",
+          "size": 1646,
+          "sha256": "45d604d583b57a77b9033eced8eb875ef342af70fcd66cf7d15c6dc89964890f"
+        },
+        {
+          "path": "prompts/stumbles.md",
+          "size": 1330,
+          "sha256": "1f2d1f048aff7b8b400006301f1ce8c232ecc7e9d5f705af27a849b2c03ea2e7"
+        },
+        {
+          "path": "references/context-safety.md",
+          "size": 1285,
+          "sha256": "10e18ebff744536d5f1eef5b98a4fe142560a47e2402d944b7786c5378e3b8b8"
+        },
+        {
+          "path": "references/github-issues.md",
+          "size": 5109,
+          "sha256": "63b2b837ab29d54259cde4da4abbb9923d18154db2088809c288930355062946"
+        },
+        {
+          "path": "references/maple-runtime.md",
+          "size": 2301,
+          "sha256": "c974dae10f392edee23b6b147d4e6fea8962049e563c7663050d0fe221458439"
+        },
+        {
+          "path": "references/redaction-policy.md",
+          "size": 2525,
+          "sha256": "2a5f1b52b8eba457a840daf979fbd6bc6793e2b27544f7e3799d26760ee77e21"
+        },
+        {
+          "path": "references/session-discovery.md",
+          "size": 1859,
+          "sha256": "6d1dced083e5d978448a78df298cf515531b0eb39b2854a4a2afbffeb69a7435"
+        },
+        {
+          "path": "references/suite-index.md",
+          "size": 2572,
+          "sha256": "10dadd5e9c14dbe3ac7da67c6a96352818b44ab29c4d4ef55e9a25c02289460f"
+        },
+        {
+          "path": "templates/bundle-README.md",
+          "size": 3672,
+          "sha256": "2e6ddc6b106028d5ebd00a50ad93a77111d675c219ee1273cd0857869e8d51ec"
+        },
+        {
+          "path": "templates/case.md",
+          "size": 2983,
+          "sha256": "597892462be83bc478536ec91f7c285f6dd25d119c560734a3a180fe8471301d"
+        },
+        {
+          "path": "templates/issue.md",
+          "size": 2734,
+          "sha256": "594b1076a739d174027f8ac59cc85f06164f717d356543f965ffc14564f8e539"
+        },
+        {
+          "path": "templates/report.md",
+          "size": 2359,
+          "sha256": "38295d0fd785e8608f330815c59ebd7047942002ec7085aecbed54681f56b0c1"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/superpowers-subagent-development",
+      "author": "official",
+      "slug": "superpowers-subagent-development",
+      "name": "Superpowers · 子代理驱动开发",
+      "skill": "superpowers-subagent-development",
+      "scenario": "coding",
+      "description": "Superpowers：按已确认计划分派独立实现与评审任务，管理工作区、进度和验收；需要当前运行环境提供子代理工具。",
+      "tags": [
+        "Superpowers",
+        "工程工作流",
+        "编程"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/superpowers-subagent-development",
+      "size": 96097,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1070,
+          "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 479,
+          "sha256": "bf7e3433aa9241e20a596ceea380a787e719997eb770c8047ca19e7e8d38c9c2"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 4633,
+          "sha256": "e05cbdf867a810549bd81b9ce2780e11b49b9a321384f98759a52d864f7ba6f5"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 20753,
+          "sha256": "34d5008e2daa8c01baff34f0a89f83a1002341e6dc35b4eb69979c94cbb9dd1c"
+        },
+        {
+          "path": "implementer-prompt.md",
+          "size": 6491,
+          "sha256": "b8ddb561a3a0e881be025f89f96978d9bacd9c07e117a4f75104362534f8b2f0"
+        },
+        {
+          "path": "re-review-prompt.md",
+          "size": 4833,
+          "sha256": "ad54d0a10f1c2c8e656456e0a46e654af5dfe5ee6bcef63428cfd69b8dcd9311"
+        },
+        {
+          "path": "references/batching.md",
+          "size": 577,
+          "sha256": "4e82ca614e4f5375b23376fdbcba8ae310e73f77baff634bdb57fb02a5ce4d80"
+        },
+        {
+          "path": "references/branch-guard.md",
+          "size": 952,
+          "sha256": "9d51283617dd4ddb3862a786872f039f793e282905cbb3a2b0657879519da3a0"
+        },
+        {
+          "path": "references/cannot-verify.md",
+          "size": 507,
+          "sha256": "60f6187cbaee46538fa0f3bb2195270e6eb10c022853ad7b9bb47a6e86b739a1"
+        },
+        {
+          "path": "references/final-review.md",
+          "size": 3178,
+          "sha256": "819ffdb37fc70a5d50fb1e1fe6438cbbe879d339a0635288b130422d939d13bf"
+        },
+        {
+          "path": "references/fix-loop.md",
+          "size": 4308,
+          "sha256": "42c47fbba46e63e07555d3ee38ad52332720f168c94e345cd82710847aa4d6a0"
+        },
+        {
+          "path": "references/handling-reports.md",
+          "size": 1056,
+          "sha256": "81a0caa24db535e95becc67d4142f2265d09676a891d70bfb7d4bd438f4229e4"
+        },
+        {
+          "path": "references/maple-runtime.md",
+          "size": 2301,
+          "sha256": "c974dae10f392edee23b6b147d4e6fea8962049e563c7663050d0fe221458439"
+        },
+        {
+          "path": "references/preflight.md",
+          "size": 1347,
+          "sha256": "523eba808820197e6c19483c98cbe446f76b8c83582dfadb5ee495b8e9be060c"
+        },
+        {
+          "path": "references/related/skills/requesting-code-review/code-reviewer.md",
+          "size": 6449,
+          "sha256": "82e370be6b3447523816286195571e4216ba56ba1ad6ad0e87862294c4c78dcb"
+        },
+        {
+          "path": "references/resuming.md",
+          "size": 608,
+          "sha256": "fd720089e90cc7d00f0629ce3f907d8b431a26adaa3110ef160b801e63ffb998"
+        },
+        {
+          "path": "references/suite-index.md",
+          "size": 2572,
+          "sha256": "10dadd5e9c14dbe3ac7da67c6a96352818b44ab29c4d4ef55e9a25c02289460f"
+        },
+        {
+          "path": "scripts/review-package",
+          "size": 2620,
+          "sha256": "de0843ce7daa96ef261240557771a86c39a9356d42f1548939c50c6fbc29cbae"
+        },
+        {
+          "path": "scripts/sdd-repo",
+          "size": 2356,
+          "sha256": "6f8256a776968d394bae679572e41ce572fd45c72074b98f9a8eb8b4f160e06f"
+        },
+        {
+          "path": "scripts/sdd-workspace",
+          "size": 8634,
+          "sha256": "3cfcc391e7239daa7818c234f524ef076b8a588a9805cb297d52ae4f5fb3b8d6"
+        },
+        {
+          "path": "scripts/task-brief",
+          "size": 11198,
+          "sha256": "bb37c1394cbe6509b0cdcacc775fe1cb7e854405892f36c4be1b17025094961b"
+        },
+        {
+          "path": "task-reviewer-prompt.md",
+          "size": 9175,
+          "sha256": "61a04c2fb29907887d8babee1594f5e35ae26d461e7e584f5b7c283215165e08"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/superpowers-tdd",
+      "author": "official",
+      "slug": "superpowers-tdd",
+      "name": "Superpowers · 测试驱动开发",
+      "skill": "superpowers-tdd",
+      "scenario": "coding",
+      "description": "Superpowers：以失败测试、最小实现和重构循环驱动功能与修复，保留随包测试设计指南。",
+      "tags": [
+        "Superpowers",
+        "工程工作流",
+        "编程"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/superpowers-tdd",
+      "size": 26224,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1070,
+          "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 475,
+          "sha256": "ebc5c3d24e91fac79cbb23363c085b2bbeba7f5f8992951ad6968517fd5f12f5"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 1191,
+          "sha256": "f5937d09e99a60e1c0be5633d2dbef0e2d8843f27875bd318c6b15900dcae0ab"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 10346,
+          "sha256": "aea91d42a71758a378dc5fc81091ce2fc60a873d08e0c4e198dffe6de950b069"
+        },
+        {
+          "path": "references/maple-runtime.md",
+          "size": 2301,
+          "sha256": "c974dae10f392edee23b6b147d4e6fea8962049e563c7663050d0fe221458439"
+        },
+        {
+          "path": "references/suite-index.md",
+          "size": 2572,
+          "sha256": "10dadd5e9c14dbe3ac7da67c6a96352818b44ab29c4d4ef55e9a25c02289460f"
+        },
+        {
+          "path": "writing-good-tests.md",
+          "size": 8269,
+          "sha256": "50bfda16906230c236bfbdb9df282c5a760ee242424ee4d91370e5d175481fc5"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/superpowers-verification",
+      "author": "official",
+      "slug": "superpowers-verification",
+      "name": "Superpowers · 交付前证据核验",
+      "skill": "superpowers-verification",
+      "scenario": "coding",
+      "description": "Superpowers：在声称完成、修复或通过之前执行对应检查，依据真实结果报告，而非根据先前状态推断。",
+      "tags": [
+        "Superpowers",
+        "工程工作流",
+        "编程"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/superpowers-verification",
+      "size": 11783,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1070,
+          "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 482,
+          "sha256": "76dab9845e9e155599f4c8fb684c39e2e4f6b5bdebad6865532eee2d6c1445c1"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 1067,
+          "sha256": "639c6be6ab67f3239e31160dd1bd61821a6c329fd17a2382dbcf880647020bf5"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 4291,
+          "sha256": "6d02cc8dbbc9880133ba5a1734a7cb225be456a2b275da03d9985a719e6f9faf"
+        },
+        {
+          "path": "references/maple-runtime.md",
+          "size": 2301,
+          "sha256": "c974dae10f392edee23b6b147d4e6fea8962049e563c7663050d0fe221458439"
+        },
+        {
+          "path": "references/suite-index.md",
+          "size": 2572,
+          "sha256": "10dadd5e9c14dbe3ac7da67c6a96352818b44ab29c4d4ef55e9a25c02289460f"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/superpowers-worktrees",
+      "author": "official",
+      "slug": "superpowers-worktrees",
+      "name": "Superpowers · 隔离工作区",
+      "skill": "superpowers-worktrees",
+      "scenario": "coding",
+      "description": "Superpowers：识别现有隔离状态，按项目约定建立或复用 Git worktree，并核对基线与工作区位置。",
+      "tags": [
+        "Superpowers",
+        "工程工作流",
+        "编程"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/superpowers-worktrees",
+      "size": 16766,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1070,
+          "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 471,
+          "sha256": "fc2815f3cdefa6b06f03764a42c9fcb231a0220a2cf171ba0be5bce481c70157"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 1016,
+          "sha256": "a7a5e7b44b89a6a1e7d5f92913623675bf4dcbd6fa7410df428e81781ac95529"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 9336,
+          "sha256": "672a1aa736ccc6db5be0b1977ff3ef174f41f5353e78eed325a137416fb6bac6"
+        },
+        {
+          "path": "references/maple-runtime.md",
+          "size": 2301,
+          "sha256": "c974dae10f392edee23b6b147d4e6fea8962049e563c7663050d0fe221458439"
+        },
+        {
+          "path": "references/suite-index.md",
+          "size": 2572,
+          "sha256": "10dadd5e9c14dbe3ac7da67c6a96352818b44ab29c4d4ef55e9a25c02289460f"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/superpowers-writing-plans",
+      "author": "official",
+      "slug": "superpowers-writing-plans",
+      "name": "Superpowers · 实施计划",
+      "skill": "superpowers-writing-plans",
+      "scenario": "coding",
+      "description": "Superpowers：把已确认的设计拆成带文件位置、具体步骤、测试和验收标准的可执行计划。",
+      "tags": [
+        "Superpowers",
+        "工程工作流",
+        "编程"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/superpowers-writing-plans",
+      "size": 18365,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1070,
+          "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 465,
+          "sha256": "76d8eb184429b795ea6ad97bd645b5e11f33fb4174268a54324cfa94fb02a428"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 892,
+          "sha256": "cbfef5c839785d66b804f76421d0265b1303414e1abaf2946be581b7f4007ffc"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 11065,
+          "sha256": "0da2183bf9e6675202c27f4ee3a7642ea36684723c083852636899a12407db97"
+        },
+        {
+          "path": "references/maple-runtime.md",
+          "size": 2301,
+          "sha256": "c974dae10f392edee23b6b147d4e6fea8962049e563c7663050d0fe221458439"
+        },
+        {
+          "path": "references/suite-index.md",
+          "size": 2572,
+          "sha256": "10dadd5e9c14dbe3ac7da67c6a96352818b44ab29c4d4ef55e9a25c02289460f"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/superpowers-writing-skills",
+      "author": "official",
+      "slug": "superpowers-writing-skills",
+      "name": "Superpowers · 编写与验证 Skill",
+      "skill": "superpowers-writing-skills",
+      "scenario": "coding",
+      "description": "Superpowers：以行为场景、基线与复测改进 Skill 的触发描述、步骤和参考资料，而不是仅检查文档格式。",
+      "tags": [
+        "Superpowers",
+        "工程工作流",
+        "编程"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/superpowers-writing-skills",
+      "size": 125333,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1070,
+          "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 466,
+          "sha256": "f0b657ea62967b63bbef8c00ac3b6d875292ad679815dd7471d27211abd99949"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 3288,
+          "sha256": "45748e0507af0aafb39ed3f816b78966d7c5c09cb1dcdd8415a505a1baa717b5"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 17537,
+          "sha256": "9ae4feb0577c571e1303eed0757de07a5f511d79a6596a6d022b146e18b9789b"
+        },
+        {
+          "path": "references/CLAUDE_MD_TESTING.md",
+          "size": 5423,
+          "sha256": "0b379a3415e185d3c434b3ad283d8aa132f3022c2a4f210f168865b5986bcef0"
+        },
+        {
+          "path": "references/anthropic-best-practices.md",
+          "size": 46197,
+          "sha256": "217629b356c09c9bd11017c9788e8fc654ca1b32c92d4a51cd490e16dd65e59a"
+        },
+        {
+          "path": "references/bulletproofing.md",
+          "size": 2625,
+          "sha256": "70dbcf2e9027854b54f64c10bb318e5d634da83d394a953b57a1c34a7f5453c0"
+        },
+        {
+          "path": "references/discovery.md",
+          "size": 8521,
+          "sha256": "fa03b71950a4bd11e10a83805b98f3aeb44d22b86cf14e6f72edd302a648fd77"
+        },
+        {
+          "path": "references/flowcharts.md",
+          "size": 1263,
+          "sha256": "ae530411bea3146b63c95e9eb273aa893d71005200ec61efc4c7b0a0f31edd5b"
+        },
+        {
+          "path": "references/graphviz-conventions.dot",
+          "size": 5970,
+          "sha256": "e2890a593c91370e384b42f2f67b1a6232c9e69dddea7891a0c1c46d7b20b694"
+        },
+        {
+          "path": "references/maple-runtime.md",
+          "size": 2301,
+          "sha256": "c974dae10f392edee23b6b147d4e6fea8962049e563c7663050d0fe221458439"
+        },
+        {
+          "path": "references/persuasion-principles.md",
+          "size": 5901,
+          "sha256": "a51bc9bf75189ea73a27b3fb504a2fdfdb966fb1f7f1cdf03203230a216ccc03"
+        },
+        {
+          "path": "references/related/skills/using-superpowers/references/gemini-tools.md",
+          "size": 4502,
+          "sha256": "0ed9ab902ba59ada06cac84d77e0c569e0f745a3496b590c72ee970c1d19cfba"
+        },
+        {
+          "path": "references/suite-index.md",
+          "size": 2572,
+          "sha256": "10dadd5e9c14dbe3ac7da67c6a96352818b44ab29c4d4ef55e9a25c02289460f"
+        },
+        {
+          "path": "references/testing-skills-with-subagents.md",
+          "size": 12601,
+          "sha256": "a1f80f659af956bb283d956014a94e918db298abac70969260ffafdb3be41ccb"
+        },
+        {
+          "path": "render-graphs.js",
+          "size": 5096,
+          "sha256": "7e5592ceb3182a8b79b751d719550a8a6f0216270e9cc3ca0a80426e52d94454"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/technical-translation",
+      "author": "official",
+      "slug": "technical-translation",
+      "name": "技术文档精准翻译",
+      "skill": "technical-translation",
+      "scenario": "translation",
+      "description": "翻译技术文档、说明和开发者内容，统一术语并保留代码、占位符、链接和结构。",
+      "tags": [
+        "翻译",
+        "技术文档",
+        "术语"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/technical-translation",
+      "size": 8450,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 7049,
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1401,
+          "sha256": "2ba6805935f79cdad701f14d1f7237a9c46f0fedb242ec33072aca542a3fd125"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/theme-factory",
+      "author": "official",
+      "slug": "theme-factory",
+      "name": "文档与网页主题配色",
+      "skill": "theme-factory",
+      "scenario": "other",
+      "description": "为文档、幻灯片和网页选择成套颜色与字体；读取随包主题样例并将设计令牌应用到现有内容。",
+      "tags": [
+        "配色",
+        "排版",
+        "主题"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/theme-factory",
+      "size": 194138,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 11345,
+          "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 564,
+          "sha256": "57cccd7b30dc3621703bd72b5c2dfe11735349a75adef444226867000c49710a"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 2536,
+          "sha256": "8cf767c43a7cce6f1583bf209b1bbe99f59bea63e704e33a3f63dbaa8e3cb8ea"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 3906,
+          "sha256": "ecd2c5b0b16dae79dd34d72d118be47fd7dc0d29ccc2f565519357fe94534da1"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "size": 46162,
+          "sha256": "a8ff7a84dee9dfb42ab448de281784387ceafdf63881b7c070ee2de7f6ed865c"
+        },
+        {
+          "path": "theme-showcase.pdf",
+          "size": 124310,
+          "sha256": "3e126eca9fe99088051f7cb984c97cedb31c7d9e09ce0ba5d61bd01e70a0d253"
+        },
+        {
+          "path": "themes/arctic-frost.md",
+          "size": 544,
+          "sha256": "868a75a8fb5b2a61d0f0ab87c437fe632d3cbab6371c418f06aa2816ac109ae0"
+        },
+        {
+          "path": "themes/botanical-garden.md",
+          "size": 519,
+          "sha256": "222cb8e7496abc9b75b29453c809fb9839e7e4b01fa45deecdd896b38d087765"
+        },
+        {
+          "path": "themes/desert-rose.md",
+          "size": 496,
+          "sha256": "bd065b8629be3b64655183927e248e3d892a27b8d184b009cfba89c96102744f"
+        },
+        {
+          "path": "themes/forest-canopy.md",
+          "size": 506,
+          "sha256": "ecb722efa24688e808b5bf323c334ca2349e989cfddd72ce8400ce5d4c4bd3e7"
+        },
+        {
+          "path": "themes/golden-hour.md",
+          "size": 528,
+          "sha256": "3444a00df971d3c2f06b665e21a2e9eb5d7d7d6f6281f2758773b8345776a139"
+        },
+        {
+          "path": "themes/midnight-galaxy.md",
+          "size": 513,
+          "sha256": "0e134c4c0324df41e34ac314269aa6829cd378cf3c304b31858d0cd158d2f944"
+        },
+        {
+          "path": "themes/modern-minimalist.md",
+          "size": 549,
+          "sha256": "b8bc572b75948d4df69c401af703b9262ed6820a3ceb270da30a529e92763614"
+        },
+        {
+          "path": "themes/ocean-depths.md",
+          "size": 555,
+          "sha256": "a7ad8eec85341dbfcb2665da827a4b6a4baee08ab3335ac02421f18e6b46b2e2"
+        },
+        {
+          "path": "themes/sunset-boulevard.md",
+          "size": 558,
+          "sha256": "658af11ab04be4923692571081ffb42a428141ae537703117b9236d9f8ee22a3"
+        },
+        {
+          "path": "themes/tech-innovation.md",
+          "size": 547,
+          "sha256": "183648163026dd5eeba3df5effa335b55ba333c3ee1fe215278605e55f40a52a"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/transcribe",
+      "author": "official",
+      "slug": "transcribe",
+      "name": "音频转写与说话人整理",
+      "skill": "transcribe",
+      "scenario": "productivity",
+      "description": "使用随包脚本转写音频，按任务选择时间戳、说话人分离或纯文本，并记录语言与实际识别结果。",
+      "tags": [
+        "ASR",
+        "转写",
+        "音频"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/transcribe",
+      "size": 28290,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 10776,
+          "sha256": "4dd13869245e356246a5b770723247bbb80a8f07a181d1d3d873a1734297cdb9"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 566,
+          "sha256": "31e14d5574a703d90c6928e767ad9e9dca8cecf57d868e04fcfdf4ca0ae7f757"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 1629,
+          "sha256": "ff7646812aea076377e8bb3bd3ca30d720d38749dc329766ddc575cf4a008d95"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 3726,
+          "sha256": "e8538cd47ffbe19a905ccce38957ef82ef39aabed721bdd5c41ece444580d9b9"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "size": 414,
+          "sha256": "fe7a20b9c03ce027e2f3023a4fd363c2d958ceeae1b7daaef77d1f6d055d97a4"
+        },
+        {
+          "path": "assets/transcribe-small.svg",
+          "size": 750,
+          "sha256": "7d67890abf0f145a77f5fb87752bb6337b394fd4e26f5969c57d82d40e369a14"
+        },
+        {
+          "path": "assets/transcribe.png",
+          "size": 1288,
+          "sha256": "0860df58af6b9e58f4445a81baca7bfd94029a447742ae9b9e896e7c5b748688"
+        },
+        {
+          "path": "references/api.md",
+          "size": 457,
+          "sha256": "a2bf7e59d69aa127b176255c5c01afbafda4e3029b12b4413e75074233ffb36d"
+        },
+        {
+          "path": "scripts/transcribe_diarize.py",
+          "size": 8684,
+          "sha256": "d623b1fed1491b7ca4b7b5b393089165e3581a83d90d5a57868241f1b2a5d951"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/vercel-composition-patterns",
+      "author": "official",
+      "slug": "vercel-composition-patterns",
+      "name": "React 组件组合模式",
+      "skill": "vercel-composition-patterns",
+      "scenario": "coding",
+      "description": "重构布尔参数膨胀和复杂组件 API，使用组合组件、状态提升与 Context 接口设计可维护组件。",
+      "tags": [
+        "React",
+        "组件",
+        "架构"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/vercel-composition-patterns",
+      "size": 55548,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1081,
+          "sha256": "0a4ed2479011b3cebc0ea262fb4280edeed3270aafb3420bf62d5086e42aa658"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 571,
+          "sha256": "a530900549f156322ebc94e0e35329fa667598bc4733f426630cb84fc7956838"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 2846,
+          "sha256": "c5379c9f9c61412330506b3ed4963daae22c72b86ddd23ec5edc8cdd5ef74acf"
+        },
+        {
+          "path": "README.md",
+          "size": 2143,
+          "sha256": "d00dda237bae3180d6c92c8f98c50ed5b2b36e0ff7fadcafe1f1724a0ab07f59"
+        },
+        {
+          "path": "REFERENCE.md",
+          "size": 22627,
+          "sha256": "89e3ddd58fcf99a53a50e25dfd21b8cde1be5f10b7df6bacd3dfa6796932f516"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 3594,
+          "sha256": "a95f42d12b4011bc73444b8a2f20097fa4c74220d4ec6a06f50c863dc11bdd32"
+        },
+        {
+          "path": "metadata.json",
+          "size": 530,
+          "sha256": "49262ed5cb4186f31ee980cf8d990be0170c51efed4908d0464a1cff9905bd05"
+        },
+        {
+          "path": "rules/_sections.md",
+          "size": 829,
+          "sha256": "a174213b87e6911e2b766995a2cbaf8d1534057076e82fb79fe3f0ecb38047df"
+        },
+        {
+          "path": "rules/_template.md",
+          "size": 329,
+          "sha256": "587f7d16b0660eb61fee4a4d3d7df2b3077d6835de170602c7d6e60bee559131"
+        },
+        {
+          "path": "rules/architecture-avoid-boolean-props.md",
+          "size": 2267,
+          "sha256": "007555ebb020f4d552582a2c4db194db71a1fd33094012e5187bcfa4f8c392d5"
+        },
+        {
+          "path": "rules/architecture-compound-components.md",
+          "size": 2600,
+          "sha256": "f246af13dc269b521cf20eb8ad99a0cb645beac381c8c9b117262c34612c8457"
+        },
+        {
+          "path": "rules/patterns-children-over-render-props.md",
+          "size": 1886,
+          "sha256": "7c45a0d21b3c4126a32cba916ee31adeae195386ad1dbbe6634aedb7457aa0ad"
+        },
+        {
+          "path": "rules/patterns-explicit-variants.md",
+          "size": 2395,
+          "sha256": "8c19e596e61807549d01ce8c6954c6358199f97a8511c0c02c625ec0efda8c0e"
+        },
+        {
+          "path": "rules/react19-no-forwardref.md",
+          "size": 953,
+          "sha256": "881830adb7534c4b2d70db426556646ad9837f5478f744f35641f635ada22227"
+        },
+        {
+          "path": "rules/state-context-interface.md",
+          "size": 4974,
+          "sha256": "09e73afbf9285fa416679cc864a287b9e8b821d0969272ab784295386d8c9bc3"
+        },
+        {
+          "path": "rules/state-decouple-implementation.md",
+          "size": 2699,
+          "sha256": "76a8c1eb29a70d8996ab3f71260345af2f7bc89deab815a421d6c87c6591a9c3"
+        },
+        {
+          "path": "rules/state-lift-state.md",
+          "size": 3224,
+          "sha256": "74c54038a6c554c748fe31cec673b80861b5d920b7553cf78cdf10d18b4b759b"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/vercel-deploy",
+      "author": "official",
+      "slug": "vercel-deploy",
+      "name": "Vercel 项目部署",
+      "skill": "vercel-deploy",
+      "scenario": "coding",
+      "description": "使用随包部署脚本或 Vercel CLI 发布网站，默认建立预览部署，并以真实地址与构建日志验证结果。",
+      "tags": [
+        "Vercel",
+        "部署",
+        "Web"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/vercel-deploy",
+      "size": 16873,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1063,
+          "sha256": "e0fad1e120e56b02bb8e65745ff5be6d3234368f2df9d0dd183183879e595fc1"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 569,
+          "sha256": "2b55cc5b542346f04be1907d63b9e0e1fc9ffe715166bdd2fcd24b869c0258bc"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 1462,
+          "sha256": "83ec8ac611d66a9911f36b0a72d05aaf8b9929b5740a4bfbd5b29c837b9e6f08"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 3565,
+          "sha256": "9e7850d6c43c158f209fd7a7556e7f3ff0abc010e0aec3fb52eea528dfc363cc"
+        },
+        {
+          "path": "agents/openai.yaml",
+          "size": 306,
+          "sha256": "5fdfff98a8cd084737f47231d65e7b8315e9036e12c8f2c90df7593f75abcf74"
+        },
+        {
+          "path": "assets/vercel-small.svg",
+          "size": 243,
+          "sha256": "169e5fedb5898d756254c29e02873508eef714a8dd11638f283ca8e7c46096a5"
+        },
+        {
+          "path": "assets/vercel.png",
+          "size": 788,
+          "sha256": "ab37ffb06bdb1ab6d076c26329e8677d057ba95d66f7e2c710221345ff6e2043"
+        },
+        {
+          "path": "scripts/deploy.sh",
+          "size": 8877,
+          "sha256": "91f16c6a298c8b70eff7b7722f860e54101be2f23cea75d2e26ec0778006f9b4"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/vercel-react-native-skills",
+      "author": "official",
+      "slug": "vercel-react-native-skills",
+      "name": "React Native 与 Expo 优化",
+      "skill": "vercel-react-native-skills",
+      "scenario": "coding",
+      "description": "参考随包规则优化 React Native 或 Expo 应用的列表、动画、渲染和原生交互。",
+      "tags": [
+        "ReactNative",
+        "Expo",
+        "性能"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/vercel-react-native-skills",
+      "size": 168319,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1081,
+          "sha256": "0a4ed2479011b3cebc0ea262fb4280edeed3270aafb3420bf62d5086e42aa658"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 570,
+          "sha256": "ec072603c8d67ed5b0cfbcc1fc900111967a3a3d4d3d5644b5a058a37b6b6f3e"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 6915,
+          "sha256": "4c472d59b7333ec8efeefa98737b199935ce8e1bdffb8d16150b1d7a098e835a"
+        },
+        {
+          "path": "README.md",
+          "size": 5067,
+          "sha256": "6a423982769350a717eb6c4888247d1401eef177893cd82aa32bbe236a968b4c"
+        },
+        {
+          "path": "REFERENCE.md",
+          "size": 73771,
+          "sha256": "72996343b8260800fbeb9af63ddaed91f14b65dc547e0922f9f8e9bd72076cbf"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 5167,
+          "sha256": "76bee9d150b88e1914cd365b9b0cff5acd236bcd6f8dde85864b7737e8f889e3"
+        },
+        {
+          "path": "metadata.json",
+          "size": 896,
+          "sha256": "59ee2274cadbd95b2220727028f0dbc26d3e0251e7937226edc9e7640756ba21"
+        },
+        {
+          "path": "rules/_sections.md",
+          "size": 2228,
+          "sha256": "21d7445e92bd7d393b420118c3fb9ebbf30aaf123a15143afb6c0b1b562cfdfd"
+        },
+        {
+          "path": "rules/_template.md",
+          "size": 631,
+          "sha256": "99df2a3ea088c6c22de2484ddc7e964d0e9923846f44c63380343ecc64455442"
+        },
+        {
+          "path": "rules/animation-derived-value.md",
+          "size": 1373,
+          "sha256": "689228e9d59227934f296563963951aa9368be0afb2a188f650de161203b1862"
+        },
+        {
+          "path": "rules/animation-gesture-detector-press.md",
+          "size": 2559,
+          "sha256": "69408d4be669e74689d865c5f50a22fc3a802d521fe493371761abd20526e58e"
+        },
+        {
+          "path": "rules/animation-gpu-properties.md",
+          "size": 2059,
+          "sha256": "f885e4179445da27cbc225e0a4aa3ed9016fc3507ca6f864392ba7a9d0bd7516"
+        },
+        {
+          "path": "rules/design-system-compound-components.md",
+          "size": 1625,
+          "sha256": "dcb10900a58fcf57cca2e27c062d02df2325a7949e08fb45e9e05cc2b132b1a6"
+        },
+        {
+          "path": "rules/fonts-config-plugin.md",
+          "size": 1393,
+          "sha256": "b92568774064a604e7a479d4c8d7263aed5609740e9161d2f2764bfff761905d"
+        },
+        {
+          "path": "rules/imports-design-system-folder.md",
+          "size": 1418,
+          "sha256": "aa6337f7f2869a46a9141ec65e02c3da5c3bf051023899b82e0f0aef5bff8423"
+        },
+        {
+          "path": "rules/js-hoist-intl.md",
+          "size": 1645,
+          "sha256": "b4b08622465ffcd5e5961878eb8c6d7359aa242d16c990b59941c9111962fe46"
+        },
+        {
+          "path": "rules/list-performance-callbacks.md",
+          "size": 1059,
+          "sha256": "db800e9dfe0080eb4954b96e2a362ee8344d08e08b1ed06bc8059450f3e6f0dd"
+        },
+        {
+          "path": "rules/list-performance-function-references.md",
+          "size": 4133,
+          "sha256": "b54470e41d578b207ee3223f6853efb7fbf8e5f83d9aecf8da16989072f99544"
+        },
+        {
+          "path": "rules/list-performance-images.md",
+          "size": 1417,
+          "sha256": "e88f16ac113c29230d674b7aa2c66c31d5772a74b1ea378d48a97b1143fe6c19"
+        },
+        {
+          "path": "rules/list-performance-inline-objects.md",
+          "size": 2308,
+          "sha256": "e2a80aac0f29c6abaf0163c1cc273d09cc8a0030ec077ca2022bbf5c309e4625"
+        },
+        {
+          "path": "rules/list-performance-item-expensive.md",
+          "size": 2466,
+          "sha256": "a68cc8ec5dba3c55761bd5df9dfd3d98485f63076868d3e03af15f1e58907ce3"
+        },
+        {
+          "path": "rules/list-performance-item-memo.md",
+          "size": 2250,
+          "sha256": "38ec1d149ee485434d11c2b9e2101dfc914afadae4a0738ca905f26b05f708c1"
+        },
+        {
+          "path": "rules/list-performance-item-types.md",
+          "size": 2749,
+          "sha256": "eed225f4e9e504bfa7db01f5395d1402545cc47de8adf1829a9408cd5d158cf6"
+        },
+        {
+          "path": "rules/list-performance-virtualize.md",
+          "size": 1742,
+          "sha256": "98cad308118acb4d6e8e975c0168ce56e2d48ca52ed47f23bc9a30667c066ada"
+        },
+        {
+          "path": "rules/monorepo-native-deps-in-app.md",
+          "size": 1091,
+          "sha256": "8368b109027fcec1b8a81bfb99718aef2b64edaba77107f73d7c465cc5a14217"
+        },
+        {
+          "path": "rules/monorepo-single-dependency-versions.md",
+          "size": 1351,
+          "sha256": "61c01b9eaab1e319bf078204231fb573bdfea3c43a6eb99e7ef73ee95d474ccc"
+        },
+        {
+          "path": "rules/navigation-native-navigators.md",
+          "size": 4941,
+          "sha256": "6642dedb57e72f0b56df5fbc3d5b8aaa91fc4456932c12712cfd076d393f32c6"
+        },
+        {
+          "path": "rules/react-compiler-destructure-functions.md",
+          "size": 1274,
+          "sha256": "8048926a4fa3fbd28fc0ecf4ba4c383a2f0ed06c2fd7330dd4a15d7f4e548044"
+        },
+        {
+          "path": "rules/react-compiler-reanimated-shared-values.md",
+          "size": 1268,
+          "sha256": "3174303a72b6849ff0eda5cd9f9650f26baa5f31ed28d35a75076af714fb2ffc"
+        },
+        {
+          "path": "rules/react-state-dispatcher.md",
+          "size": 2255,
+          "sha256": "7ec5b653e3ff8d9ca97d8d66981cce5590c0e49fa79ab708fd6324542b588870"
+        },
+        {
+          "path": "rules/react-state-fallback.md",
+          "size": 1735,
+          "sha256": "eb76e386d71680bfdfc0ab64dba1221f4d3d0fdcb4980bb4a871381d58e9e58b"
+        },
+        {
+          "path": "rules/react-state-minimize.md",
+          "size": 1740,
+          "sha256": "31b989de61defda1c61d8578c4700efd64a427218c3f3dbb7062a1666e1cbe43"
+        },
+        {
+          "path": "rules/rendering-no-falsy-and.md",
+          "size": 1812,
+          "sha256": "7300fa45ac3a4968db144727a21052421bc62de9b5e9f6f59e28bd16d2fff001"
+        },
+        {
+          "path": "rules/rendering-text-in-text-component.md",
+          "size": 697,
+          "sha256": "fc67897b6126b6b5574f4d284a6c5b2282528fe89de8ec08e6cfd2a86ab5b235"
+        },
+        {
+          "path": "rules/scroll-position-no-state.md",
+          "size": 1936,
+          "sha256": "70aa1ee679e755556d7b01b326431fe898d3c23ddba40d0da6bdac23c87a1525"
+        },
+        {
+          "path": "rules/state-ground-truth.md",
+          "size": 2172,
+          "sha256": "9f3efc73d2e66a5deb3199c9774f42524cd6a0f69784af38301946be5d747cb5"
+        },
+        {
+          "path": "rules/ui-expo-image.md",
+          "size": 1648,
+          "sha256": "c3c13cce3dd2cc7f8a9b4861e5743af98f62e28f5699f72f492e79a335cfae55"
+        },
+        {
+          "path": "rules/ui-image-gallery.md",
+          "size": 2546,
+          "sha256": "b34d1ba03710ed9622187716541ae618968e7d03bc28895c2ac918d3cc5853f1"
+        },
+        {
+          "path": "rules/ui-measure-views.md",
+          "size": 2232,
+          "sha256": "170d058abc4900ea9e851e54f5e8b437ffffc2c9d3847ae35e30a515c8990c3d"
+        },
+        {
+          "path": "rules/ui-menus.md",
+          "size": 4598,
+          "sha256": "5964adbecfe9aeb28d736a4eaacec6469a1c4ca3f48779d243eb38b6d181cfe9"
+        },
+        {
+          "path": "rules/ui-native-modals.md",
+          "size": 1859,
+          "sha256": "d803493b3046ad31cbb2c189f1fffb948fd0055050e3c322589bd548421e23a8"
+        },
+        {
+          "path": "rules/ui-pressable.md",
+          "size": 1534,
+          "sha256": "52cdbad127d713d7d32c59ef74ab1bbd6dca211edc9b25993453f7f4545e79fa"
+        },
+        {
+          "path": "rules/ui-safe-area-scroll.md",
+          "size": 1579,
+          "sha256": "3dd776caef2344d73529010940b50042861d06d31a192122a4df64bc06aed0e8"
+        },
+        {
+          "path": "rules/ui-scrollview-content-inset.md",
+          "size": 1317,
+          "sha256": "89e4bbe5e9a602660f4155e9d4c0dee09db1adf21c73f47213cd67ec896e5a13"
+        },
+        {
+          "path": "rules/ui-styling.md",
+          "size": 2212,
+          "sha256": "cdef4d8b1a097b844e5992ab78e66a2dc604faf1e90f8d325a0eb116e8ef6a7e"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/vercel-react-view-transitions",
+      "author": "official",
+      "slug": "vercel-react-view-transitions",
+      "name": "React 页面与共享元素转场",
+      "skill": "vercel-react-view-transitions",
+      "scenario": "coding",
+      "description": "为 React 页面切换、共享元素与列表重排设计原生 View Transition，并核对版本支持和降级行为。",
+      "tags": [
+        "React",
+        "动画",
+        "转场"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/vercel-react-view-transitions",
+      "size": 126366,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1081,
+          "sha256": "0a4ed2479011b3cebc0ea262fb4280edeed3270aafb3420bf62d5086e42aa658"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 573,
+          "sha256": "d6e43f23e42ad2750ea67b9834621998f14ccf12fc2cba865639656adab571a5"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 2423,
+          "sha256": "696acf42899da9813df20d66ae8e211c5027bb6c9a8bb194c2342dbb1111dbfc"
+        },
+        {
+          "path": "README.md",
+          "size": 2234,
+          "sha256": "2b959727bb85eb94ea0e1223c3aa694160903a00b673f0510abc1833651f3900"
+        },
+        {
+          "path": "REFERENCE.md",
+          "size": 59091,
+          "sha256": "8b7fda2b09714504e8d692c1d21bb16940ffeab70a411544c83294a552401db9"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 14914,
+          "sha256": "4ff0f4705dc5013d0a905ed79aeaa431ae1430bd5e0a8fef31b6a9f5936d67b0"
+        },
+        {
+          "path": "metadata.json",
+          "size": 852,
+          "sha256": "b1a5ae09f3904dc83dab79f518d033bd98f1e2f55caabfdb5beeeaaf0ca5e4c2"
+        },
+        {
+          "path": "references/css-recipes.md",
+          "size": 8337,
+          "sha256": "f4a5b92a7aad6befd2779e498ab04311277f179b240d2170f0a68a1444024d51"
+        },
+        {
+          "path": "references/implementation.md",
+          "size": 9280,
+          "sha256": "87687de5fa2f775a6b5134ee02863ebede9ee6bc42ea8ed99bd53aa5325e78f4"
+        },
+        {
+          "path": "references/nextjs.md",
+          "size": 10700,
+          "sha256": "f926a645d5e4c62fcc2d5832be0f3ad048f2ee1d17f8476324e2bc407e4b3a07"
+        },
+        {
+          "path": "references/patterns.md",
+          "size": 11941,
+          "sha256": "da24d7f37c7e6b8ecbcf05525ef613d8f5be94655c233d6fa62833c8a746604f"
+        },
+        {
+          "path": "references/troubleshooting.md",
+          "size": 4940,
+          "sha256": "aa6811d276dcf06dcc9aba90d1e11e1d0a29146604bf7c89a9e93a6fa8883c7a"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/web-design-guidelines",
+      "author": "official",
+      "slug": "web-design-guidelines",
+      "name": "Web 可用性与无障碍检查",
+      "skill": "web-design-guidelines",
+      "scenario": "coding",
+      "description": "按随包固定版本规则审查网页的键盘操作、焦点、表单、排版和加载反馈，输出文件与行号。",
+      "tags": [
+        "无障碍",
+        "Web",
+        "UX"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/web-design-guidelines",
+      "size": 13659,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1081,
+          "sha256": "0a4ed2479011b3cebc0ea262fb4280edeed3270aafb3420bf62d5086e42aa658"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 572,
+          "sha256": "c3d1393df9735fc6a9e4b087a1670043c2247049a57749a1ce36ad06b8dcc318"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 1031,
+          "sha256": "7194619b79f5304322e25bed8e15aca0e15cf920d7652d41253a6ed8d89c459b"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 2920,
+          "sha256": "735a2ccf41789ad4d8892052d5370671a2588d2fefb6b084681f8a71cdf2ae1a"
+        },
+        {
+          "path": "references/command.md",
+          "size": 8055,
+          "sha256": "d246b026f4f29b5823a9cc857f9edf3d2507002e055e32040cadeaf3b38e0234"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/webapp-testing",
+      "author": "official",
+      "slug": "webapp-testing",
+      "name": "Web 应用自动化测试",
+      "skill": "webapp-testing",
+      "scenario": "coding",
+      "description": "使用 Playwright 验证本地 Web 页面交互，启动测试服务、定位元素、截图并保存复现证据。",
+      "tags": [
+        "Playwright",
+        "测试",
+        "浏览器"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/webapp-testing",
+      "size": 71556,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 11345,
+          "sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 565,
+          "sha256": "58a06dbe6265058bbe84eba4236a5ee7d5cc07f98507593c0bd7659b55735d2b"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 1538,
+          "sha256": "e035c8d63161621c0453488a9e9aa4538fffaeecfbff83bfb64d1b2a452841e8"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 4810,
+          "sha256": "e45263ae5c9fbeb7f8c4939ced4386c5f995c3496122b66b63c6d9d0f9d09c39"
+        },
+        {
+          "path": "THIRD_PARTY_NOTICES.md",
+          "size": 46162,
+          "sha256": "a8ff7a84dee9dfb42ab448de281784387ceafdf63881b7c070ee2de7f6ed865c"
+        },
+        {
+          "path": "examples/console_logging.py",
+          "size": 1027,
+          "sha256": "ea46877289acb82da7e7ce59d0bc37c8977cd57e2a006d0c88d7a1c625bf95da"
+        },
+        {
+          "path": "examples/element_discovery.py",
+          "size": 1463,
+          "sha256": "d63c89604a22f8845d724e95dda45db49b1bf57c25ce0a83afbb7b8da3d402f0"
+        },
+        {
+          "path": "examples/static_html_automation.py",
+          "size": 953,
+          "sha256": "9d533aafb875ee3ab8b8ebf8f5b9003ac8d999da3d09b285cce252e623140064"
+        },
+        {
+          "path": "scripts/with_server.py",
+          "size": 3693,
+          "sha256": "b0dcf4918935b795f4eda9821579b9902119235ff4447f687a30286e7d0925fd"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/weekly-planning",
+      "author": "official",
+      "slug": "weekly-planning",
+      "name": "周报与下周计划",
+      "skill": "weekly-planning",
+      "scenario": "productivity",
+      "description": "把工作记录整理成基于结果的周报，并按依赖、截止时间和实际可用时间形成下周计划。",
+      "tags": [
+        "周报",
+        "计划",
+        "工作总结"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/weekly-planning",
+      "size": 8403,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 7049,
+          "sha256": "7179683e8000e6bdc9bbc60d85edf0a4ac8e76f951857f54fcb775d5886f1309"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1354,
+          "sha256": "1986ab0ab3a6891b268c6cde170db600d6689629cb197500ce54065586c1237d"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
+    {
+      "id": "official/writing-guidelines",
+      "author": "official",
+      "slug": "writing-guidelines",
+      "name": "技术文档语言与风格检查",
+      "skill": "writing-guidelines",
+      "scenario": "writing",
+      "description": "按随包写作规则审查文档的清晰度、语气、术语和步骤，结合目标项目风格给出可执行修改。",
+      "tags": [
+        "技术文档",
+        "文风",
+        "编辑"
+      ],
+      "language": "zh-CN",
+      "path": "skills/official/writing-guidelines",
+      "size": 19743,
+      "files": [
+        {
+          "path": "LICENSE.txt",
+          "size": 1081,
+          "sha256": "0a4ed2479011b3cebc0ea262fb4280edeed3270aafb3420bf62d5086e42aa658"
+        },
+        {
+          "path": "NOTICE.md",
+          "size": 569,
+          "sha256": "2a0221176a0c4358345bd52cd4d1da605a30f41942118f9a1058d735cd474176"
+        },
+        {
+          "path": "ORIGIN.json",
+          "size": 1198,
+          "sha256": "e65bc566a0de4f39c36f972e51598e7e45e6b4d7fec7c5a0000f978c0fc7885c"
+        },
+        {
+          "path": "SKILL.md",
+          "size": 1599,
+          "sha256": "0e06cdc30c20998b8ac583282484106cd501a16b51de001ded906a8e11795a21"
+        },
+        {
+          "path": "references/LICENSE.txt",
+          "size": 1068,
+          "sha256": "7ecf613390251c6a08d66982519db39f2ae7fc2e474c65630adea78e84dc4445"
+        },
+        {
+          "path": "references/command.md",
+          "size": 14228,
+          "sha256": "fb638d7821bb4472e4492aedcfb51f2636c7d31d34ff9f01cca5bcdce9b1841f"
+        }
+      ],
+      "updated_at": "2026-12-15T17:21:02Z"
+    },
     {
       "id": "official/commit-message",
       "author": "official",
